@@ -1,673 +1,666 @@
-2026-12-03 15:59:03.422273 [NOTICE] [Context.cc:310] Downloading 382 item(s)
-2026-12-03 15:59:03.429828 [NOTICE] [ServerStatMan.cc:230] ServerStat file logs/server-stats.txt loaded successfully.
-2026-12-03 15:59:08.513955 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ACL4SSR_program_ads
-2026-12-03 15:59:08.522744 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ACL4SSR_web_ads
-2026-12-03 15:59:08.549311 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/1hosts_official_inclusions
-2026-12-03 15:59:08.559272 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/1hosts_staged_inclusions
-2026-12-03 15:59:08.574071 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/1hosts_official_pro_inclusions
-2026-12-03 15:59:08.582278 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_unwanted_iranian
-2026-12-03 15:59:08.582519 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/1hosts_staged_pro_inclusions
-2026-12-03 15:59:08.596080 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_feodotracker
-2026-12-03 15:59:08.619560 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_adservers_and_trackers
-2026-12-03 15:59:08.627544 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_activation
-2026-12-03 15:59:08.634814 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_fake_domains
-2026-12-03 15:59:08.637112 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/abvpn_adult
-2026-12-03 15:59:08.642478 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/abvpn_ads
-2026-12-03 15:59:08.655981 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_search_blacklist
-2026-12-03 15:59:08.660474 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/abvpn_general
-2026-12-03 15:59:08.661173 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/additional_hosts_parking_iranian
-2026-12-03 15:59:08.711512 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_sslbl
-2026-12-03 15:59:08.804847 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/adaway
-2026-12-03 15:59:08.805056 [ERROR] [AbstractCommand.cc:349] CUID#15 - Download aborted. URI=https://threatfox.abuse.ch/export/json/domains/full/
-Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://threatfox.abuse.ch/export/json/domains/full/
-  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
-2026-12-03 15:59:08.805313 [NOTICE] [RequestGroupMan.cc:424] Download GID#761df645b343de2e not complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_threatfox_domains
-2026-12-03 15:59:08.805935 [ERROR] [AbstractCommand.cc:349] CUID#16 - Download aborted. URI=https://threatfox.abuse.ch/export/json/ip-port/full/
+2026-12-04 21:32:41.545648 [NOTICE] [Context.cc:310] Downloading 382 item(s)
+2026-12-04 21:32:41.554913 [NOTICE] [ServerStatMan.cc:230] ServerStat file logs/server-stats.txt loaded successfully.
+2026-12-04 21:32:41.576680 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ACL4SSR_program_ads
+2026-12-04 21:32:41.596650 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ACL4SSR_web_ads
+2026-12-04 21:32:41.600060 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_unwanted_iranian
+2026-12-04 21:32:41.628852 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_feodotracker
+2026-12-04 21:32:41.647922 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/1hosts_official_inclusions
+2026-12-04 21:32:41.648893 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/abvpn_adult
+2026-12-04 21:32:41.652416 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_adservers_and_trackers
+2026-12-04 21:32:41.653537 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/1hosts_staged_pro_inclusions
+2026-12-04 21:32:41.654017 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_activation
+2026-12-04 21:32:41.656257 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/1hosts_official_pro_inclusions
+2026-12-04 21:32:41.657855 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_search_blacklist
+2026-12-04 21:32:41.661542 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_fake_domains
+2026-12-04 21:32:41.664565 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/1hosts_staged_inclusions
+2026-12-04 21:32:41.680236 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/additional_hosts_parking_iranian
+2026-12-04 21:32:41.682492 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/abvpn_general
+2026-12-04 21:32:41.688177 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/abvpn_ads
+2026-12-04 21:32:41.710173 [ERROR] [AbstractCommand.cc:349] CUID#16 - Download aborted. URI=https://threatfox.abuse.ch/export/json/ip-port/full/
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://threatfox.abuse.ch/export/json/ip-port/full/
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
-2026-12-03 15:59:08.805957 [ERROR] [AbstractCommand.cc:349] CUID#17 - Download aborted. URI=https://urlhaus.abuse.ch/downloads/csv_online/
+2026-12-04 21:32:41.710215 [NOTICE] [RequestGroupMan.cc:424] Download GID#73e2c2b420f16718 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_threatfox_ips
+2026-12-04 21:32:41.722479 [ERROR] [AbstractCommand.cc:349] CUID#15 - Download aborted. URI=https://threatfox.abuse.ch/export/json/domains/full/
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://threatfox.abuse.ch/export/json/domains/full/
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
+2026-12-04 21:32:41.722517 [NOTICE] [RequestGroupMan.cc:424] Download GID#632238ec696fe163 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_threatfox_domains
+2026-12-04 21:32:41.748452 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/antispam_it
+2026-12-04 21:32:41.749533 [ERROR] [AbstractCommand.cc:349] CUID#17 - Download aborted. URI=https://urlhaus.abuse.ch/downloads/csv_online/
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://urlhaus.abuse.ch/downloads/csv_online/
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
-2026-12-03 15:59:08.805973 [ERROR] [AbstractCommand.cc:349] CUID#18 - Download aborted. URI=https://urlhaus.abuse.ch/downloads/csv_recent/
+2026-12-04 21:32:41.749558 [NOTICE] [RequestGroupMan.cc:424] Download GID#405ca34a139432a6 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_urlhaus_online
+2026-12-04 21:32:41.764030 [ERROR] [AbstractCommand.cc:349] CUID#18 - Download aborted. URI=https://urlhaus.abuse.ch/downloads/csv_recent/
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://urlhaus.abuse.ch/downloads/csv_recent/
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
-2026-12-03 15:59:08.806316 [NOTICE] [RequestGroupMan.cc:424] Download GID#83c87869fe79ada9 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_threatfox_ips
-2026-12-03 15:59:08.806331 [NOTICE] [RequestGroupMan.cc:424] Download GID#169b49370baa204e not complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_urlhaus_online
-2026-12-03 15:59:08.806337 [NOTICE] [RequestGroupMan.cc:424] Download GID#b09dd8698f9aa7da not complete: /tmp/tmp.hlVym1BYHt/BLOCK/abuse_ch_urlhaus_recent
-2026-12-03 15:59:08.807521 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anti_axelspringer
-2026-12-03 15:59:08.808064 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/antispam_it
-2026-12-03 15:59:08.846428 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/antisocialengineer
-2026-12-03 15:59:08.864278 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anti_porn
-2026-12-03 15:59:09.015088 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anti_ad
-2026-12-03 15:59:09.023653 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blockconvert_adblock
-2026-12-03 15:59:09.023927 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blockconvert_internal
-2026-12-03 15:59:09.024916 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/alienvault
-2026-12-03 15:59:09.025684 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/apple_telemetry
-2026-12-03 15:59:09.028316 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/bjornstar
-2026-12-03 15:59:09.030384 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blocklist_de
-2026-12-03 15:59:09.087595 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blokada_exodusprivacy
-2026-12-03 15:59:09.117586 [ERROR] [AbstractCommand.cc:401] CUID#55 - Download aborted. URI=https://blocklistproject.github.io/Lists/alt-version/everything-nl.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://blocklistproject.github.io/Lists/alt-version/everything-nl.txt
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:09.117755 [NOTICE] [RequestGroupMan.cc:424] Download GID#05d494f08a262679 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/blp_everything
-2026-12-03 15:59:09.187075 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blp_smart_tv
-2026-12-03 15:59:09.192257 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blp_vaping
-2026-12-03 15:59:09.193032 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blp_whatsapp
-2026-12-03 15:59:09.193404 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_hostnames
-2026-12-03 15:59:09.193966 [NOTICE] [HttpResponse.cc:168] CUID#46 - Redirecting to https://binarydefense.com/banlist.txt
-2026-12-03 15:59:09.194312 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/air_anti_icann
-2026-12-03 15:59:09.215414 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blokada_tracker_radar
-2026-12-03 15:59:09.346107 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/antipopads
-2026-12-03 15:59:09.346533 [ERROR] [AbstractCommand.cc:401] CUID#45 - Download aborted. URI=https://ayashige.herokuapp.com/api/v1/domains/
+2026-12-04 21:32:41.764090 [NOTICE] [RequestGroupMan.cc:424] Download GID#31f776daab5aaec2 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_urlhaus_recent
+2026-12-04 21:32:41.774673 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anti_axelspringer
+2026-12-04 21:32:41.781911 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/alienvault
+2026-12-04 21:32:41.830410 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/adaway
+2026-12-04 21:32:41.838752 [NOTICE] [HttpResponse.cc:168] CUID#46 - Redirecting to https://binarydefense.com/banlist.txt
+2026-12-04 21:32:41.843480 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anti_porn
+2026-12-04 21:32:41.850569 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/antisocialengineer
+2026-12-04 21:32:41.850691 [ERROR] [AbstractCommand.cc:401] CUID#45 - Download aborted. URI=https://ayashige.herokuapp.com/api/v1/domains/
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://ayashige.herokuapp.com/api/v1/domains/
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:09.346849 [NOTICE] [RequestGroupMan.cc:424] Download GID#03f34f748de7e726 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/ayashige
-2026-12-03 15:59:09.347026 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_ioc_ip_src
-2026-12-03 15:59:09.349065 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/binarydefense
-2026-12-03 15:59:09.349095 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_ioc_domain
-2026-12-03 15:59:09.349973 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_ioc_ip_dst
-2026-12-03 15:59:09.350542 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/c2_intel_feeds
-2026-12-03 15:59:09.380203 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_covid
-2026-12-03 15:59:09.596415 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/chrisjudk
-2026-12-03 15:59:09.601700 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cps_illuminate
-2026-12-03 15:59:09.603138 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/air_ads
-2026-12-03 15:59:09.603395 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blackbird
-2026-12-03 15:59:09.603631 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_ioc_url
-2026-12-03 15:59:09.604747 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/air_cryptojacking
-2026-12-03 15:59:09.622215 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cps_iocs
-2026-12-03 15:59:09.631745 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/botvrij_misp_ip_dst
-2026-12-03 15:59:09.643492 [NOTICE] [HttpResponse.cc:168] CUID#72 - Redirecting to https://gitlab.com/users/sign_in
-2026-12-03 15:59:09.652412 [ERROR] [AbstractCommand.cc:349] CUID#72 - Download aborted. URI=https://gitlab.com/ZeroDot1/CoinBlockerLists/-/raw/master/list_optional.txt
+2026-12-04 21:32:41.850922 [NOTICE] [RequestGroupMan.cc:424] Download GID#63a8df12c2ae5f33 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/ayashige
+2026-12-04 21:32:41.853605 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/bjornstar
+2026-12-04 21:32:41.870580 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/binarydefense
+2026-12-04 21:32:41.887410 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blockconvert_adblock
+2026-12-04 21:32:41.907860 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/apple_telemetry
+2026-12-04 21:32:41.926348 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blockconvert_internal
+2026-12-04 21:32:41.965961 [ERROR] [AbstractCommand.cc:401] CUID#55 - Download aborted. URI=https://blocklistproject.github.io/Lists/alt-version/everything-nl.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://blocklistproject.github.io/Lists/alt-version/everything-nl.txt
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:32:41.966074 [NOTICE] [RequestGroupMan.cc:424] Download GID#3a137e3da063954a not complete: /tmp/tmp.XnuW6KGG09/BLOCK/blp_everything
+2026-12-04 21:32:41.975688 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blp_smart_tv
+2026-12-04 21:32:41.978061 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blp_vaping
+2026-12-04 21:32:41.984619 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anti_ad
+2026-12-04 21:32:41.987268 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blokada_exodusprivacy
+2026-12-04 21:32:42.010473 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blp_whatsapp
+2026-12-04 21:32:42.068203 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blocklist_de
+2026-12-04 21:32:42.068969 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blokada_tracker_radar
+2026-12-04 21:32:42.070595 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_ioc_ip_src
+2026-12-04 21:32:42.073917 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/c2_intel_feeds
+2026-12-04 21:32:42.116038 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/air_anti_icann
+2026-12-04 21:32:42.118994 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_ioc_url
+2026-12-04 21:32:42.122013 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_ioc_ip_dst
+2026-12-04 21:32:42.133739 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/antipopads
+2026-12-04 21:32:42.148993 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_hostnames
+2026-12-04 21:32:42.152873 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_misp_ip_dst
+2026-12-04 21:32:42.215340 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cps_illuminate
+2026-12-04 21:32:42.231791 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cps_iocs
+2026-12-04 21:32:42.255848 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/chrisjudk
+2026-12-04 21:32:42.264374 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_ioc_domain
+2026-12-04 21:32:42.272490 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blackbird
+2026-12-04 21:32:42.293621 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cps_predict
+2026-12-04 21:32:42.295578 [NOTICE] [HttpResponse.cc:168] CUID#72 - Redirecting to https://gitlab.com/users/sign_in
+2026-12-04 21:32:42.303674 [ERROR] [AbstractCommand.cc:349] CUID#72 - Download aborted. URI=https://gitlab.com/ZeroDot1/CoinBlockerLists/-/raw/master/list_optional.txt
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://gitlab.com/users/sign_in
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
-2026-12-03 15:59:09.688451 [ERROR] [AbstractCommand.cc:349] CUID#81 - Download aborted. URI=https://api.cybercure.ai/feed/get_url?type=json
+2026-12-04 21:32:42.310027 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/botvrij_covid
+2026-12-04 21:32:42.320312 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cps_stalkerware
+2026-12-04 21:32:42.346049 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cinsscore
+2026-12-04 21:32:42.365183 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/air_cryptojacking
+2026-12-04 21:32:42.387426 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/air_ads
+2026-12-04 21:32:42.421972 [NOTICE] [HttpResponse.cc:168] CUID#81 - Redirecting to https://gitlab.com/users/sign_in
+2026-12-04 21:32:42.430401 [ERROR] [AbstractCommand.cc:349] CUID#81 - Download aborted. URI=https://gitlab.com/ZeroDot1/CoinBlockerLists/raw/master/list_optional.txt
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://gitlab.com/users/sign_in
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:42.460090 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cryptoscamdb_blacklist
+2026-12-04 21:32:42.477944 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/d3ward
+2026-12-04 21:32:42.530798 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/air_gambling
+2026-12-04 21:32:42.535189 [NOTICE] [HttpResponse.cc:168] CUID#87 - Redirecting to https://projects.gitlab.io/auth?domain=https://zerodot1.gitlab.io&root_namespace_id=1932776&state=A3y0tjEsiZXr6JsZHys27w==&code_challenge=bLn1KpO9HuDiu8IFbIQJXNJKaO1YgT_y4Ugx7eXGro8
+2026-12-04 21:32:42.543763 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/damengzhu
+2026-12-04 21:32:42.554316 [ERROR] [AbstractCommand.cc:349] CUID#82 - Download aborted. URI=https://api.cybercure.ai/feed/get_url?type=json
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://api.cybercure.ai/feed/get_url?type=json
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=520
-2026-12-03 15:59:09.688471 [NOTICE] [RequestGroupMan.cc:424] Download GID#ab041b035b3f7bb4 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/cyber_cure_urls
-2026-12-03 15:59:09.710012 [ERROR] [AbstractCommand.cc:349] CUID#80 - Download aborted. URI=https://api.cybercure.ai/feed/get_ips?type=json
+2026-12-04 21:32:42.554351 [NOTICE] [RequestGroupMan.cc:424] Download GID#3b2b6d3730918c39 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/cyber_cure_urls
+2026-12-04 21:32:42.563849 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cryptolaemus
+2026-12-04 21:32:42.568824 [ERROR] [AbstractCommand.cc:349] CUID#80 - Download aborted. URI=https://api.cybercure.ai/feed/get_ips?type=json
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://api.cybercure.ai/feed/get_ips?type=json
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=520
-2026-12-03 15:59:09.710029 [NOTICE] [RequestGroupMan.cc:424] Download GID#cf2a14150512a470 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/cyber_cure_ips
-2026-12-03 15:59:09.724829 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cps_stalkerware
-2026-12-03 15:59:09.865798 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cps_predict
-2026-12-03 15:59:09.871194 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/d3ward
-2026-12-03 15:59:09.872592 [NOTICE] [HttpResponse.cc:168] CUID#84 - Redirecting to https://gitlab.com/users/sign_in
-2026-12-03 15:59:09.873938 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/air_gambling
-2026-12-03 15:59:09.876820 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cinsscore
-2026-12-03 15:59:09.877419 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cryptolaemus
-2026-12-03 15:59:09.896927 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cryptoscamdb_blacklist
-2026-12-03 15:59:09.902038 [ERROR] [AbstractCommand.cc:349] CUID#84 - Download aborted. URI=https://gitlab.com/ZeroDot1/CoinBlockerLists/raw/master/list_optional.txt
+2026-12-04 21:32:42.568857 [NOTICE] [RequestGroupMan.cc:424] Download GID#187c63ac12ffd109 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/cyber_cure_ips
+2026-12-04 21:32:42.570527 [NOTICE] [HttpResponse.cc:168] CUID#87 - Redirecting to https://gitlab.com/oauth/authorize?client_id=5059a88907e1b093c23df47d996183b101a862a5e53e099b563120d1308db2c1&redirect_uri=https://projects.gitlab.io/auth&response_type=code&state=A3y0tjEsiZXr6JsZHys27w==&scope=api&root_namespace_id=1932776&code_challenge=bLn1KpO9HuDiu8IFbIQJXNJKaO1YgT_y4Ugx7eXGro8&code_challenge_method=S256
+2026-12-04 21:32:42.605315 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dandelion_antimalware
+2026-12-04 21:32:42.631855 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dandelionsprout_norwegian
+2026-12-04 21:32:42.639109 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dataplane_sipinvitation
+2026-12-04 21:32:42.658695 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dataplane_sipregistration
+2026-12-04 21:32:42.663852 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anudeep_coinminer
+2026-12-04 21:32:42.678867 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dan_pollock
+2026-12-04 21:32:42.681235 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dataplane_vncrfb
+2026-12-04 21:32:42.691584 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/disconnectme_entities
+2026-12-04 21:32:42.695040 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dataplane_sshpwauth
+2026-12-04 21:32:42.703963 [NOTICE] [HttpResponse.cc:168] CUID#87 - Redirecting to https://gitlab.com/users/sign_in
+2026-12-04 21:32:42.714642 [ERROR] [AbstractCommand.cc:349] CUID#87 - Download aborted. URI=https://zerodot1.gitlab.io/CoinBlockerLists/list_optional.txt
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://gitlab.com/users/sign_in
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
-2026-12-03 15:59:10.000536 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/combindprivacyblocklists
-2026-12-03 15:59:10.006362 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dandelion_antimalware
-2026-12-03 15:59:10.043208 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cname_trackers
-2026-12-03 15:59:10.049325 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dandelionsprout_norwegian
-2026-12-03 15:59:10.054456 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dan_pollock
-2026-12-03 15:59:10.055305 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/damengzhu
-2026-12-03 15:59:10.099947 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dataplane_sipinvitation
-2026-12-03 15:59:10.112691 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/disconnectme_entities
-2026-12-03 15:59:10.124435 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/digitalside_domains
-2026-12-03 15:59:10.149045 [NOTICE] [HttpResponse.cc:168] CUID#94 - Redirecting to https://projects.gitlab.io/auth?domain=https://zerodot1.gitlab.io&root_namespace_id=1932776&state=VIl6WZ2FLog5qlxH0nBnNg==&code_challenge=oWATMDMzTe2uLifw5fw_srnBRBv4rENAAuMkl8Bhe5g
-2026-12-03 15:59:10.155606 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dataplane_sipregistration
-2026-12-03 15:59:10.212757 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/air_malware
-2026-12-03 15:59:10.216254 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/discord_suspicious_links
-2026-12-03 15:59:10.217391 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anudeep_facebook
-2026-12-03 15:59:10.220454 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anudeep_coinminer
-2026-12-03 15:59:10.232211 [NOTICE] [HttpResponse.cc:168] CUID#94 - Redirecting to https://gitlab.com/oauth/authorize?client_id=5059a88907e1b093c23df47d996183b101a862a5e53e099b563120d1308db2c1&redirect_uri=https://projects.gitlab.io/auth&response_type=code&state=VIl6WZ2FLog5qlxH0nBnNg==&scope=api&root_namespace_id=1932776&code_challenge=oWATMDMzTe2uLifw5fw_srnBRBv4rENAAuMkl8Bhe5g&code_challenge_method=S256
-2026-12-03 15:59:10.246529 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/discord_phishing_links
-2026-12-03 15:59:10.275096 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/durablenapkin_scams
-2026-12-03 15:59:10.287787 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dshield
-2026-12-03 15:59:10.288788 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dataplane_vncrfb
-2026-12-03 15:59:10.311537 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dataplane_sipquery
-2026-12-03 15:59:10.319294 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dogino_discord
-2026-12-03 15:59:10.324411 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/durablenapkin_avast
-2026-12-03 15:59:10.333746 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/fademind_unchecky
-2026-12-03 15:59:10.341240 [NOTICE] [HttpResponse.cc:168] CUID#86 - Redirecting to https://coi.gov.cz/userdata/files/dokumenty-ke-stazeni/open-data/rizikove.csv
-2026-12-03 15:59:10.352680 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/durablenapkin_luminati
-2026-12-03 15:59:10.362652 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/dataplane_sshpwauth
-2026-12-03 15:59:10.366532 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/easylist_finnish
-2026-12-03 15:59:10.381228 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/durablenapkin_tvstream
-2026-12-03 15:59:10.429047 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cyberhost
-2026-12-03 15:59:10.433031 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/easylist_indonesian
-2026-12-03 15:59:10.433175 [NOTICE] [HttpResponse.cc:168] CUID#94 - Redirecting to https://gitlab.com/users/sign_in
-2026-12-03 15:59:10.445193 [ERROR] [AbstractCommand.cc:349] CUID#94 - Download aborted. URI=https://zerodot1.gitlab.io/CoinBlockerLists/list_optional.txt
-Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://gitlab.com/users/sign_in
-  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
-2026-12-03 15:59:10.445277 [NOTICE] [RequestGroupMan.cc:424] Download GID#6c1da299acfcdbf5 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/coinblockerlists_optional
-2026-12-03 15:59:10.446234 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/energized_unblock
-2026-12-03 15:59:10.465324 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/durablenapkin_streaming
-2026-12-03 15:59:10.490346 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cybercrime_ccmgate
-2026-12-03 15:59:10.514774 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/darklist
-2026-12-03 15:59:10.516177 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/frellwits
-2026-12-03 15:59:10.529626 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/bruteforceblocker
-2026-12-03 15:59:10.583505 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/giox_filtri
-2026-12-03 15:59:10.641189 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/giox_facebook
-2026-12-03 15:59:10.643323 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/czech_risky_eshops
-2026-12-03 15:59:10.732854 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/firehol_level4
-2026-12-03 15:59:10.733522 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/goodbye_ads_leeco
-2026-12-03 15:59:10.734167 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/goodbye_ads_core
-2026-12-03 15:59:10.740799 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/goodbye_ads_samsung
-2026-12-03 15:59:10.741883 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/goodbye_ads_spotify
-2026-12-03 15:59:10.742463 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/goodbye_ads_xiaomi
-2026-12-03 15:59:10.824709 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/fanboy_indian
-2026-12-03 15:59:10.825122 [ERROR] [AbstractCommand.cc:401] CUID#149 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_light-ultimate.txt
+2026-12-04 21:32:42.714921 [NOTICE] [RequestGroupMan.cc:424] Download GID#3a7298415e6c0f70 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/coinblockerlists_optional
+2026-12-04 21:32:42.749335 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cname_trackers
+2026-12-04 21:32:42.766999 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dataplane_sipquery
+2026-12-04 21:32:42.775876 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/discord_suspicious_links
+2026-12-04 21:32:42.782113 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/discord_phishing_links
+2026-12-04 21:32:42.817428 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/combindprivacyblocklists
+2026-12-04 21:32:42.840600 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/durablenapkin_avast
+2026-12-04 21:32:42.842666 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/durablenapkin_scams
+2026-12-04 21:32:42.859738 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dshield
+2026-12-04 21:32:42.861280 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cybercrime_ccmgate
+2026-12-04 21:32:42.873678 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/dogino_discord
+2026-12-04 21:32:42.874603 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/durablenapkin_luminati
+2026-12-04 21:32:42.877728 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/fademind_unchecky
+2026-12-04 21:32:42.893409 [NOTICE] [HttpResponse.cc:168] CUID#86 - Redirecting to https://coi.gov.cz/userdata/files/dokumenty-ke-stazeni/open-data/rizikove.csv
+2026-12-04 21:32:42.899849 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/air_malware
+2026-12-04 21:32:42.902869 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/easylist_finnish
+2026-12-04 21:32:42.911017 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/bruteforceblocker
+2026-12-04 21:32:42.916342 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/durablenapkin_streaming
+2026-12-04 21:32:42.925889 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/energized_unblock
+2026-12-04 21:32:42.926688 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/durablenapkin_tvstream
+2026-12-04 21:32:42.953037 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/easylist_indonesian
+2026-12-04 21:32:42.956485 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/frellwits
+2026-12-04 21:32:42.966581 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/darklist
+2026-12-04 21:32:43.070587 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cyberhost
+2026-12-04 21:32:43.176055 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/czech_risky_eshops
+2026-12-04 21:32:43.179927 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cert_pl
+2026-12-04 21:32:43.180563 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/giox_facebook
+2026-12-04 21:32:43.185553 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/giox_filtri
+2026-12-04 21:32:43.228671 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/firehol_level4
+2026-12-04 21:32:43.229663 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/fanboy_indian
+2026-12-04 21:32:43.237573 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/fanboy_antifonts
+2026-12-04 21:32:43.245805 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/goodbye_ads_samsung
+2026-12-04 21:32:43.253891 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/goodbye_ads_spotify
+2026-12-04 21:32:43.257857 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/goodbye_ads_xiaomi
+2026-12-04 21:32:43.292204 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/goodbye_ads_leeco
+2026-12-04 21:32:43.305528 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/fanboy_cookiemonster
+2026-12-04 21:32:43.306749 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/cybercrime_all
+2026-12-04 21:32:43.351535 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/esox_lucius
+2026-12-04 21:32:43.353266 [ERROR] [AbstractCommand.cc:401] CUID#149 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_light-ultimate.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_light-ultimate.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:10.825197 [NOTICE] [RequestGroupMan.cc:424] Download GID#3732387122587721 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/hagezi_default
-2026-12-03 15:59:10.843248 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/esox_lucius
-2026-12-03 15:59:10.848371 [ERROR] [AbstractCommand.cc:401] CUID#150 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_proplus-ultimate.txt
+2026-12-04 21:32:43.353371 [NOTICE] [RequestGroupMan.cc:424] Download GID#dcfa9cf3ff163e0e not complete: /tmp/tmp.XnuW6KGG09/BLOCK/hagezi_default
+2026-12-04 21:32:43.360025 [ERROR] [AbstractCommand.cc:401] CUID#150 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_proplus-ultimate.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_proplus-ultimate.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:10.848440 [NOTICE] [RequestGroupMan.cc:424] Download GID#1edddf99dfe14e98 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/hagezi_extra
-2026-12-03 15:59:10.893825 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/fanboy_cookiemonster
-2026-12-03 15:59:10.916766 [ERROR] [AbstractCommand.cc:401] CUID#152 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_tif.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_tif.txt
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:10.916863 [NOTICE] [RequestGroupMan.cc:424] Download GID#6c0f91d159093aae not complete: /tmp/tmp.hlVym1BYHt/BLOCK/hagezi_threats
-2026-12-03 15:59:10.944523 [ERROR] [AbstractCommand.cc:401] CUID#151 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_popupads.txt
+2026-12-04 21:32:43.360154 [NOTICE] [RequestGroupMan.cc:424] Download GID#a59ea07082819820 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/hagezi_extra
+2026-12-04 21:32:43.367641 [ERROR] [AbstractCommand.cc:401] CUID#151 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_popupads.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_popupads.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:10.944608 [NOTICE] [RequestGroupMan.cc:424] Download GID#9de619c996109891 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/hagezi_popupads
-2026-12-03 15:59:10.962239 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/fanboy_antifonts
-2026-12-03 15:59:10.974827 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/anudeep_adservers
-2026-12-03 15:59:11.008136 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cert_pl
-2026-12-03 15:59:11.032880 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/futaguard_nofarm
-2026-12-03 15:59:11.040694 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/futaguard_lowtech
-2026-12-03 15:59:11.079752 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/cybercrime_all
-2026-12-03 15:59:11.118948 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/futaguard_rpz
-2026-12-03 15:59:11.212772 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/futaguard_tw165
-2026-12-03 15:59:11.258402 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/hexxium
-2026-12-03 15:59:11.376345 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/giox_siteblock
-2026-12-03 15:59:11.378310 [ERROR] [AbstractCommand.cc:349] CUID#156 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/cookie.txt
-Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/cookie.txt
-  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.378763 [NOTICE] [RequestGroupMan.cc:424] Download GID#177c0902e672fd5b not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_cookie
-2026-12-03 15:59:11.388943 [ERROR] [AbstractCommand.cc:349] CUID#153 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/advertising.txt
-Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/advertising.txt
-  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.389131 [NOTICE] [RequestGroupMan.cc:424] Download GID#dbbe5e98a9b2670f not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_advertising
-2026-12-03 15:59:11.404030 [ERROR] [AbstractCommand.cc:349] CUID#157 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/domains.txt
-Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/domains.txt
-  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.404097 [NOTICE] [RequestGroupMan.cc:424] Download GID#5296745902ce6ded not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_domains
-2026-12-03 15:59:11.414098 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/hostsvn
-2026-12-03 15:59:11.417556 [ERROR] [AbstractCommand.cc:349] CUID#159 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/reject.txt
+2026-12-04 21:32:43.367756 [NOTICE] [RequestGroupMan.cc:424] Download GID#789315564f3721bb not complete: /tmp/tmp.XnuW6KGG09/BLOCK/hagezi_popupads
+2026-12-04 21:32:43.368476 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/futaguard_lowtech
+2026-12-04 21:32:43.369892 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anudeep_facebook
+2026-12-04 21:32:43.408057 [ERROR] [AbstractCommand.cc:401] CUID#152 - Download aborted. URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_tif.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/hagezi/dns-blocklists/main/submit_pullrequest_here/deny_tif.txt
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:32:43.408195 [NOTICE] [RequestGroupMan.cc:424] Download GID#60e6f23ebd75b255 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/hagezi_threats
+2026-12-04 21:32:43.411050 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/goodbye_ads_core
+2026-12-04 21:32:43.424601 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/futaguard_rpz
+2026-12-04 21:32:43.458885 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/futaguard_nofarm
+2026-12-04 21:32:43.602625 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/futaguard_tw165
+2026-12-04 21:32:43.725737 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/greensnow
+2026-12-04 21:32:43.753421 [ERROR] [AbstractCommand.cc:349] CUID#159 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/reject.txt
 Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/reject.txt
   -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.417637 [NOTICE] [RequestGroupMan.cc:424] Download GID#d5f35d0a125c8a43 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_reject
-2026-12-03 15:59:11.454044 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/greensnow
-2026-12-03 15:59:11.503685 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/iam_py_test_antimalware
-2026-12-03 15:59:11.522038 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/hpthreatresearch_ta551
-2026-12-03 15:59:11.534310 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_ai
-2026-12-03 15:59:11.535830 [ERROR] [AbstractCommand.cc:349] CUID#160 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/spam.txt
+2026-12-04 21:32:43.753517 [NOTICE] [RequestGroupMan.cc:424] Download GID#601a326ae41dfefe not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_reject
+2026-12-04 21:32:43.759101 [ERROR] [AbstractCommand.cc:349] CUID#157 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/domains.txt
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/domains.txt
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
+2026-12-04 21:32:43.759198 [NOTICE] [RequestGroupMan.cc:424] Download GID#59a62a35c63786d7 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_domains
+2026-12-04 21:32:43.760594 [ERROR] [AbstractCommand.cc:349] CUID#153 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/advertising.txt
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/advertising.txt
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
+2026-12-04 21:32:43.760702 [NOTICE] [RequestGroupMan.cc:424] Download GID#ae7f6c216af724a5 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_advertising
+2026-12-04 21:32:43.768403 [ERROR] [AbstractCommand.cc:349] CUID#156 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/cookie.txt
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/cookie.txt
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
+2026-12-04 21:32:43.768489 [NOTICE] [RequestGroupMan.cc:424] Download GID#9b7df45203f66baf not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_cookie
+2026-12-04 21:32:43.774051 [ERROR] [AbstractCommand.cc:349] CUID#160 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/spam.txt
 Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/spam.txt
   -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.536853 [ERROR] [AbstractCommand.cc:349] CUID#162 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/telemetry.txt
-Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/telemetry.txt
-  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.537049 [NOTICE] [RequestGroupMan.cc:424] Download GID#097ede96ca14c95e not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_spam_domains
-2026-12-03 15:59:11.537056 [NOTICE] [RequestGroupMan.cc:424] Download GID#3afcc5352b036cd3 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_telemetry
-2026-12-03 15:59:11.544028 [ERROR] [AbstractCommand.cc:349] CUID#163 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/trackers.txt
-Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/trackers.txt
-  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.544084 [NOTICE] [RequestGroupMan.cc:424] Download GID#3f43a26952adf48f not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_trackers
-2026-12-03 15:59:11.546577 [ERROR] [AbstractCommand.cc:349] CUID#161 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/spam.netset
+2026-12-04 21:32:43.774169 [NOTICE] [RequestGroupMan.cc:424] Download GID#368e4f290bbec0ad not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_spam_domains
+2026-12-04 21:32:43.809351 [ERROR] [AbstractCommand.cc:349] CUID#161 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/spam.netset
 Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/spam.netset
   -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
-2026-12-03 15:59:11.546655 [NOTICE] [RequestGroupMan.cc:424] Download GID#fa1a1bd72c7c2a49 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_spam_ips
-2026-12-03 15:59:11.548229 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_badasn
-2026-12-03 15:59:11.594938 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/geoffrey_frogeye_multiparty
-2026-12-03 15:59:11.663465 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/giox_upd
-2026-12-03 15:59:11.671531 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/infinitytec_ads_and_trackers
-2026-12-03 15:59:11.671798 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/infinitytec_multi_level_marketing
-2026-12-03 15:59:11.673529 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/infinitytec_scams_and_phishing
-2026-12-03 15:59:11.701459 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/infinitytec_medical_pseudoscience
-2026-12-03 15:59:11.702935 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ios_trackers
-2026-12-03 15:59:11.743349 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ipsum
-2026-12-03 15:59:11.745953 [NOTICE] [HttpResponse.cc:168] CUID#173 - Redirecting to http://list.iblocklist.com/humantest?list=dufcxgnbjsdwmwctgfuj&fileformat=cidr&archiveformat=gz
-2026-12-03 15:59:11.770081 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ilpl
-2026-12-03 15:59:11.816578 [ERROR] [AbstractCommand.cc:349] CUID#173 - Download aborted. URI=http://list.iblocklist.com?list=dufcxgnbjsdwmwctgfuj&fileformat=cidr&archiveformat=gz
+2026-12-04 21:32:43.809457 [NOTICE] [RequestGroupMan.cc:424] Download GID#d60881d80b5833d8 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_spam_ips
+2026-12-04 21:32:43.830710 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/giox_siteblock
+2026-12-04 21:32:43.839421 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/hostsvn
+2026-12-04 21:32:43.840731 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/geoffrey_frogeye_multiparty
+2026-12-04 21:32:43.866748 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_badasn
+2026-12-04 21:32:43.873900 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/hexxium
+2026-12-04 21:32:43.883123 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_ai
+2026-12-04 21:32:43.899836 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/iam_py_test_antimalware
+2026-12-04 21:32:43.910719 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/hpthreatresearch_ta551
+2026-12-04 21:32:43.947643 [ERROR] [AbstractCommand.cc:349] CUID#162 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/telemetry.txt
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/telemetry.txt
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
+2026-12-04 21:32:43.947798 [NOTICE] [RequestGroupMan.cc:424] Download GID#8b39f3066133f65f not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_telemetry
+2026-12-04 21:32:43.960129 [NOTICE] [HttpResponse.cc:168] CUID#173 - Redirecting to http://list.iblocklist.com/humantest?list=dufcxgnbjsdwmwctgfuj&fileformat=cidr&archiveformat=gz
+2026-12-04 21:32:43.965149 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/infinitytec_ads_and_trackers
+2026-12-04 21:32:43.987600 [ERROR] [AbstractCommand.cc:349] CUID#173 - Download aborted. URI=http://list.iblocklist.com?list=dufcxgnbjsdwmwctgfuj&fileformat=cidr&archiveformat=gz
 Exception: [AbstractCommand.cc:351] errorCode=24 URI=http://list.iblocklist.com/humantest?list=dufcxgnbjsdwmwctgfuj&fileformat=cidr&archiveformat=gz
   -> [HttpSkipResponseCommand.cc:215] errorCode=24 Authorization failed.
-2026-12-03 15:59:11.816598 [NOTICE] [RequestGroupMan.cc:424] Download GID#65cdec554faadc60 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/iblocklist_pedos
-2026-12-03 15:59:11.919361 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/herrbischoff_ipbl
-2026-12-03 15:59:11.936701 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/interserver
-2026-12-03 15:59:11.946220 [NOTICE] [HttpResponse.cc:168] CUID#184 - Redirecting to https://isc.sans.edu/properbots.html
-2026-12-03 15:59:11.954909 [NOTICE] [HttpResponse.cc:168] CUID#185 - Redirecting to https://isc.sans.edu/properbots.html
-2026-12-03 15:59:11.955276 [NOTICE] [HttpResponse.cc:168] CUID#189 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:11.956717 [NOTICE] [HttpResponse.cc:168] CUID#187 - Redirecting to https://isc.sans.edu/properbots.html
-2026-12-03 15:59:11.957738 [NOTICE] [HttpResponse.cc:168] CUID#202 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:11.970661 [NOTICE] [HttpResponse.cc:168] CUID#186 - Redirecting to https://isc.sans.edu/properbots.html
-2026-12-03 15:59:11.972484 [NOTICE] [HttpResponse.cc:168] CUID#188 - Redirecting to https://isc.sans.edu/properbots.html
-2026-12-03 15:59:11.994926 [NOTICE] [HttpResponse.cc:168] CUID#216 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.072357 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/in0de
-2026-12-03 15:59:12.079733 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_adscore
-2026-12-03 15:59:12.098856 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_alphastrike
-2026-12-03 15:59:12.102880 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_censys
-2026-12-03 15:59:12.106338 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_arbor
-2026-12-03 15:59:12.107008 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_blindferret
-2026-12-03 15:59:12.115635 [NOTICE] [HttpResponse.cc:168] CUID#217 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.128571 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_shodan
-2026-12-03 15:59:12.163006 [NOTICE] [HttpResponse.cc:168] CUID#229 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.167239 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_ciarmy
-2026-12-03 15:59:12.174653 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_cybergreen
-2026-12-03 15:59:12.200053 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_erratasec
-2026-12-03 15:59:12.253259 [NOTICE] [HttpResponse.cc:168] CUID#231 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.257541 [NOTICE] [HttpResponse.cc:168] CUID#230 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.277532 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/fanboy_ultimate
-2026-12-03 15:59:12.277814 [NOTICE] [HttpResponse.cc:168] CUID#234 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.278763 [NOTICE] [HttpResponse.cc:168] CUID#233 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.284585 [NOTICE] [HttpResponse.cc:168] CUID#232 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.312232 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_ipip
-2026-12-03 15:59:12.320168 [NOTICE] [HttpResponse.cc:168] CUID#236 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.321759 [NOTICE] [HttpResponse.cc:168] CUID#237 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.328394 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_internetcensus
-2026-12-03 15:59:12.336264 [NOTICE] [HttpResponse.cc:168] CUID#238 - Redirecting to https://isc.sans.edu/blockme.html
-2026-12-03 15:59:12.339044 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/honeynet_asia_mssqld
-2026-12-03 15:59:12.385123 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_rapid7sonar
-2026-12-03 15:59:12.388636 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_onyphe
-2026-12-03 15:59:12.390398 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_recyber
-2026-12-03 15:59:12.394592 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/honeynet_asia_smbd
-2026-12-03 15:59:12.397385 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_netsystems
-2026-12-03 15:59:12.436013 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_univmichigan
-2026-12-03 15:59:12.442763 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_stretchoid
-2026-12-03 15:59:12.491913 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_scorecard
-2026-12-03 15:59:12.506981 [ERROR] [AbstractCommand.cc:401] CUID#250 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Amazon-FireStick/hosts
+2026-12-04 21:32:43.987642 [NOTICE] [RequestGroupMan.cc:424] Download GID#95bc0b461da6243e not complete: /tmp/tmp.XnuW6KGG09/BLOCK/iblocklist_pedos
+2026-12-04 21:32:44.013041 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/infinitytec_medical_pseudoscience
+2026-12-04 21:32:44.037793 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/infinitytec_scams_and_phishing
+2026-12-04 21:32:44.038589 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/infinitytec_multi_level_marketing
+2026-12-04 21:32:44.057854 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ipsum
+2026-12-04 21:32:44.079872 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/fanboy_ultimate
+2026-12-04 21:32:44.084401 [ERROR] [AbstractCommand.cc:349] CUID#163 - Download aborted. URI=https://git.herrbischoff.com/trackers/plain/trackers.txt
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://git.herrbischoff.com/trackers/plain/trackers.txt
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `expired'
+2026-12-04 21:32:44.084486 [NOTICE] [RequestGroupMan.cc:424] Download GID#8e9ddf775d10414b not complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_trackers
+2026-12-04 21:32:44.107900 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ios_trackers
+2026-12-04 21:32:44.131930 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/herrbischoff_ipbl
+2026-12-04 21:32:44.134251 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/interserver
+2026-12-04 21:32:44.146573 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/giox_upd
+2026-12-04 21:32:44.173878 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/anudeep_adservers
+2026-12-04 21:32:44.200021 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ilpl
+2026-12-04 21:32:44.451631 [NOTICE] [HttpResponse.cc:168] CUID#187 - Redirecting to https://isc.sans.edu/properbots.html
+2026-12-04 21:32:44.458696 [NOTICE] [HttpResponse.cc:168] CUID#186 - Redirecting to https://isc.sans.edu/properbots.html
+2026-12-04 21:32:44.463559 [NOTICE] [HttpResponse.cc:168] CUID#189 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.468530 [NOTICE] [HttpResponse.cc:168] CUID#190 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.470601 [NOTICE] [HttpResponse.cc:168] CUID#184 - Redirecting to https://isc.sans.edu/properbots.html
+2026-12-04 21:32:44.474957 [NOTICE] [HttpResponse.cc:168] CUID#188 - Redirecting to https://isc.sans.edu/properbots.html
+2026-12-04 21:32:44.480794 [NOTICE] [HttpResponse.cc:168] CUID#185 - Redirecting to https://isc.sans.edu/properbots.html
+2026-12-04 21:32:44.508801 [NOTICE] [HttpResponse.cc:168] CUID#191 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.509810 [NOTICE] [HttpResponse.cc:168] CUID#192 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.602309 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/in0de
+2026-12-04 21:32:44.668459 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_blindferret
+2026-12-04 21:32:44.680193 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_arbor
+2026-12-04 21:32:44.689966 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_adscore
+2026-12-04 21:32:44.700210 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_alphastrike
+2026-12-04 21:32:44.713107 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_censys
+2026-12-04 21:32:44.768702 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_ciarmy
+2026-12-04 21:32:44.775971 [NOTICE] [HttpResponse.cc:168] CUID#229 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.789648 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_cybergreen
+2026-12-04 21:32:44.811435 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_erratasec
+2026-12-04 21:32:44.828689 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_internetcensus
+2026-12-04 21:32:44.934924 [NOTICE] [HttpResponse.cc:168] CUID#230 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.935743 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_ipip
+2026-12-04 21:32:44.960203 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/blocklist_ua
+2026-12-04 21:32:44.960543 [NOTICE] [HttpResponse.cc:168] CUID#231 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.960661 [NOTICE] [HttpResponse.cc:168] CUID#232 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.960673 [NOTICE] [HttpResponse.cc:168] CUID#234 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:44.976785 [NOTICE] [HttpResponse.cc:168] CUID#233 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:45.024255 [NOTICE] [HttpResponse.cc:168] CUID#235 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:45.062057 [NOTICE] [HttpResponse.cc:168] CUID#237 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:45.062821 [NOTICE] [HttpResponse.cc:168] CUID#236 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:45.081079 [NOTICE] [HttpResponse.cc:168] CUID#238 - Redirecting to https://isc.sans.edu/blockme.html
+2026-12-04 21:32:45.113115 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/honeynet_asia_mssqld
+2026-12-04 21:32:45.114712 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_netsystems
+2026-12-04 21:32:45.146439 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_rapid7sonar
+2026-12-04 21:32:45.147528 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_scorecard
+2026-12-04 21:32:45.150554 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_onyphe
+2026-12-04 21:32:45.159141 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_recyber
+2026-12-04 21:32:45.176013 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/honeynet_asia_smbd
+2026-12-04 21:32:45.221563 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_shodan
+2026-12-04 21:32:45.225854 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jawz101
+2026-12-04 21:32:45.226628 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_stretchoid
+2026-12-04 21:32:45.238611 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_univsydney
+2026-12-04 21:32:45.266979 [ERROR] [AbstractCommand.cc:401] CUID#250 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Amazon-FireStick/hosts
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Amazon-FireStick/hosts
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.507044 [NOTICE] [RequestGroupMan.cc:424] Download GID#f10b90d8f51454a8 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/kodopenguin_amazon_firestick
-2026-12-03 15:59:12.546337 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/isc_univsydney
-2026-12-03 15:59:12.567178 [ERROR] [AbstractCommand.cc:401] CUID#251 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Android-Mini-Template/hosts
+2026-12-04 21:32:45.267097 [NOTICE] [RequestGroupMan.cc:424] Download GID#730b7dd509809327 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/kodopenguin_amazon_firestick
+2026-12-04 21:32:45.275230 [ERROR] [AbstractCommand.cc:401] CUID#251 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Android-Mini-Template/hosts
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Android-Mini-Template/hosts
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.567250 [NOTICE] [RequestGroupMan.cc:424] Download GID#181e5d2056ffe4b8 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/kodopenguin_android
-2026-12-03 15:59:12.569568 [ERROR] [AbstractCommand.cc:401] CUID#252 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Gaming-Full-Template/hosts
+2026-12-04 21:32:45.275329 [NOTICE] [RequestGroupMan.cc:424] Download GID#9588e586edacee00 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/kodopenguin_android
+2026-12-04 21:32:45.306146 [ERROR] [AbstractCommand.cc:401] CUID#252 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Gaming-Full-Template/hosts
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Gaming-Full-Template/hosts
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.569649 [NOTICE] [RequestGroupMan.cc:424] Download GID#dd01026ebca0df35 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/kodopenguin_gaming
-2026-12-03 15:59:12.576336 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/kadhosts
-2026-12-03 15:59:12.584320 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jamesbrine
-2026-12-03 15:59:12.599959 [ERROR] [AbstractCommand.cc:401] CUID#253 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Main-Template/hosts
+2026-12-04 21:32:45.306270 [NOTICE] [RequestGroupMan.cc:424] Download GID#1a972bea0bc11627 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/kodopenguin_gaming
+2026-12-04 21:32:45.313327 [ERROR] [AbstractCommand.cc:401] CUID#253 - Download aborted. URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Main-Template/hosts
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/KodoPengin/GameIndustry-hosts-Template/master/Main-Template/hosts
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.600032 [NOTICE] [RequestGroupMan.cc:424] Download GID#850a94e656133ff6 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/kodopenguin_main
-2026-12-03 15:59:12.624491 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jawz101
-2026-12-03 15:59:12.700808 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_hate_and_junk
-2026-12-03 15:59:12.748247 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_dating
-2026-12-03 15:59:12.776371 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_facebook
-2026-12-03 15:59:12.779488 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_amp_hosts
-2026-12-03 15:59:12.802130 [ERROR] [AbstractCommand.cc:401] CUID#260 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/1st_domains.txt
+2026-12-04 21:32:45.313423 [NOTICE] [RequestGroupMan.cc:424] Download GID#b6bdad4e282c4b1e not complete: /tmp/tmp.XnuW6KGG09/BLOCK/kodopenguin_main
+2026-12-04 21:32:45.368800 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/isc_univmichigan
+2026-12-04 21:32:45.387456 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_ads_and_tracking
+2026-12-04 21:32:45.415481 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jamesbrine
+2026-12-04 21:32:45.430522 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_facebook
+2026-12-04 21:32:45.431412 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_hate_and_junk
+2026-12-04 21:32:45.447328 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/kadhosts
+2026-12-04 21:32:45.450448 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_dating
+2026-12-04 21:32:45.499992 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_tracking_aggressive
+2026-12-04 21:32:45.501615 [ERROR] [AbstractCommand.cc:401] CUID#260 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/1st_domains.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/1st_domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.802226 [NOTICE] [RequestGroupMan.cc:424] Download GID#10ad412c62cc1f36 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_adblocking_first_domains
-2026-12-03 15:59:12.848081 [ERROR] [AbstractCommand.cc:401] CUID#261 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/3rd_domains.txt
+2026-12-04 21:32:45.501710 [NOTICE] [RequestGroupMan.cc:424] Download GID#f845bcbc3f0d4516 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_adblocking_first_domains
+2026-12-04 21:32:45.504847 [ERROR] [AbstractCommand.cc:401] CUID#261 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/3rd_domains.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/adblocking/filters-share/3rd_domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.848171 [NOTICE] [RequestGroupMan.cc:424] Download GID#b86d5a4bb51e3f24 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_adblocking_third_domains
-2026-12-03 15:59:12.905305 [ERROR] [AbstractCommand.cc:401] CUID#263 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/3rd_domains.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/3rd_domains.txt
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.905403 [NOTICE] [RequestGroupMan.cc:424] Download GID#0f19efacfd89e936 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_analytics_third_domains
-2026-12-03 15:59:12.905660 [ERROR] [AbstractCommand.cc:401] CUID#262 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/1st_domains.txt
+2026-12-04 21:32:45.504947 [NOTICE] [RequestGroupMan.cc:424] Download GID#64ec88bb57f93259 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_adblocking_third_domains
+2026-12-04 21:32:45.548167 [ERROR] [AbstractCommand.cc:401] CUID#262 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/1st_domains.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/1st_domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.905850 [NOTICE] [RequestGroupMan.cc:424] Download GID#462fa7a528e433a1 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_analytics_first_domains
-2026-12-03 15:59:12.933267 [ERROR] [AbstractCommand.cc:401] CUID#264 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/1st_domains.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/1st_domains.txt
+2026-12-04 21:32:45.548296 [NOTICE] [RequestGroupMan.cc:424] Download GID#b41d3a1527d43e66 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_analytics_first_domains
+2026-12-04 21:32:45.564217 [ERROR] [AbstractCommand.cc:401] CUID#263 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/3rd_domains.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/analytics/filters-share/3rd_domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.933334 [NOTICE] [RequestGroupMan.cc:424] Download GID#d3574fc5b2677488 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_annoyance_first_domains
-2026-12-03 15:59:12.988304 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_tracking_aggressive
-2026-12-03 15:59:12.989039 [ERROR] [AbstractCommand.cc:401] CUID#265 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/3rd_domains.txt
+2026-12-04 21:32:45.564337 [NOTICE] [RequestGroupMan.cc:424] Download GID#2a4528acca1cef3c not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_analytics_third_domains
+2026-12-04 21:32:45.570520 [ERROR] [AbstractCommand.cc:401] CUID#265 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/3rd_domains.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/3rd_domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:12.989190 [NOTICE] [RequestGroupMan.cc:424] Download GID#017862ce7a3bebd2 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/listkr_annoyance_third_domains
-2026-12-03 15:59:13.125340 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/blocklist_ua
-2026-12-03 15:59:13.126906 [ERROR] [AbstractCommand.cc:401] CUID#268 - Download aborted. URI=https://raw.githubusercontent.com/logroid/adaway-hosts/master/hosts.txt
+2026-12-04 21:32:45.570605 [NOTICE] [RequestGroupMan.cc:424] Download GID#8dfc021a13bf527d not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_annoyance_third_domains
+2026-12-04 21:32:45.576874 [ERROR] [AbstractCommand.cc:401] CUID#264 - Download aborted. URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/1st_domains.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/List-KR/List-KR/refs/heads/master/annoyance/filters-share/1st_domains.txt
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:32:45.576960 [NOTICE] [RequestGroupMan.cc:424] Download GID#b7aedd87d71c7308 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/listkr_annoyance_first_domains
+2026-12-04 21:32:45.586516 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lightswitch_amp_hosts
+2026-12-04 21:32:45.626161 [ERROR] [AbstractCommand.cc:401] CUID#268 - Download aborted. URI=https://raw.githubusercontent.com/logroid/adaway-hosts/master/hosts.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/logroid/adaway-hosts/master/hosts.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.127584 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_phishing_ips
-2026-12-03 15:59:13.127597 [NOTICE] [RequestGroupMan.cc:424] Download GID#1d1aad5c13f3d550 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/logroid
-2026-12-03 15:59:13.131057 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_malware_domains
-2026-12-03 15:59:13.131576 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_malware_ips
-2026-12-03 15:59:13.131922 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_scam_domains
-2026-12-03 15:59:13.132206 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_scam_ips
-2026-12-03 15:59:13.132516 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_web_shell_domains
-2026-12-03 15:59:13.132937 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_web_shell_ips
-2026-12-03 15:59:13.133239 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/littlecordines_general
-2026-12-03 15:59:13.137267 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lukes_list
-2026-12-03 15:59:13.156106 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/littlecordines_porn
-2026-12-03 15:59:13.161216 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/jeroengui_phishing_domains
-2026-12-03 15:59:13.168230 [ERROR] [AbstractCommand.cc:349] CUID#270 - Download aborted. URI=http://phishing.mailscanner.info/phishing.bad.sites.conf
+2026-12-04 21:32:45.626278 [NOTICE] [RequestGroupMan.cc:424] Download GID#84337d04956b9707 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/logroid
+2026-12-04 21:32:45.634913 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_phishing_domains
+2026-12-04 21:32:45.636907 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_malware_ips
+2026-12-04 21:32:45.638059 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_phishing_ips
+2026-12-04 21:32:45.649887 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/littlecordines_general
+2026-12-04 21:32:45.650394 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_web_shell_domains
+2026-12-04 21:32:45.662194 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_scam_ips
+2026-12-04 21:32:45.662377 [ERROR] [AbstractCommand.cc:349] CUID#270 - Download aborted. URI=http://phishing.mailscanner.info/phishing.bad.sites.conf
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://phishing.mailscanner.info/phishing.bad.sites.conf
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
-2026-12-03 15:59:13.168275 [NOTICE] [RequestGroupMan.cc:424] Download GID#1371e49349728e29 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/mailscanner_bad_phishing
-2026-12-03 15:59:13.248402 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/lightswitch_ads_and_tracking
-2026-12-03 15:59:13.248995 [ERROR] [AbstractCommand.cc:401] CUID#275 - Download aborted. URI=https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt
+2026-12-04 21:32:45.662606 [NOTICE] [RequestGroupMan.cc:424] Download GID#02f722bed1171446 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/mailscanner_bad_phishing
+2026-12-04 21:32:45.677836 [ERROR] [AbstractCommand.cc:401] CUID#275 - Download aborted. URI=https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.249105 [ERROR] [AbstractCommand.cc:401] CUID#276 - Download aborted. URI=https://raw.githubusercontent.com/stamparm/aux/master/fetch-some-list.txt
+2026-12-04 21:32:45.677958 [NOTICE] [RequestGroupMan.cc:424] Download GID#3092d2ffb49bb437 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/maltrail_domains
+2026-12-04 21:32:45.689981 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/lukes_list
+2026-12-04 21:32:45.692000 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/matomo
+2026-12-04 21:32:45.692856 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/littlecordines_porn
+2026-12-04 21:32:45.695273 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/majkiit_hostfile
+2026-12-04 21:32:45.700371 [ERROR] [AbstractCommand.cc:401] CUID#276 - Download aborted. URI=https://raw.githubusercontent.com/stamparm/aux/master/fetch-some-list.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/stamparm/aux/master/fetch-some-list.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.249337 [NOTICE] [RequestGroupMan.cc:424] Download GID#334eec1eec1631ad not complete: /tmp/tmp.hlVym1BYHt/BLOCK/maltrail_domains
-2026-12-03 15:59:13.249350 [NOTICE] [RequestGroupMan.cc:424] Download GID#db33963530b11b13 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/maltrail_ips
-2026-12-03 15:59:13.253718 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/malware_discoverer
-2026-12-03 15:59:13.254046 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/metamask
-2026-12-03 15:59:13.258564 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/matomo
-2026-12-03 15:59:13.260663 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/marktron_fakenews
-2026-12-03 15:59:13.265020 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/minecraft_hosts
-2026-12-03 15:59:13.265640 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/majkiit_hostfile
-2026-12-03 15:59:13.275974 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/msedge
-2026-12-03 15:59:13.291529 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/migueldemoura_ads
-2026-12-03 15:59:13.332548 [ERROR] [AbstractCommand.cc:401] CUID#285 - Download aborted. URI=https://raw.githubusercontent.com/miriquidi/dns-block-lists/main/block.txt
+2026-12-04 21:32:45.700471 [NOTICE] [RequestGroupMan.cc:424] Download GID#13bcc50ccc4b1932 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/maltrail_ips
+2026-12-04 21:32:45.740512 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_scam_domains
+2026-12-04 21:32:45.741529 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_malware_domains
+2026-12-04 21:32:45.742463 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/metamask
+2026-12-04 21:32:45.764363 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/minecraft_hosts
+2026-12-04 21:32:45.768005 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/jeroengui_web_shell_ips
+2026-12-04 21:32:45.774279 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/migueldemoura_ads
+2026-12-04 21:32:45.775546 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/marktron_fakenews
+2026-12-04 21:32:45.784280 [ERROR] [AbstractCommand.cc:401] CUID#285 - Download aborted. URI=https://raw.githubusercontent.com/miriquidi/dns-block-lists/main/block.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/miriquidi/dns-block-lists/main/block.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.332694 [NOTICE] [RequestGroupMan.cc:424] Download GID#914fd82986803cf0 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/miriquidi
-2026-12-03 15:59:13.341008 [ERROR] [AbstractCommand.cc:401] CUID#291 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/cname-cloaking-blocklist/master/domains
+2026-12-04 21:32:45.784355 [NOTICE] [RequestGroupMan.cc:424] Download GID#621710ce39fae63a not complete: /tmp/tmp.XnuW6KGG09/BLOCK/miriquidi
+2026-12-04 21:32:45.794253 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/malware_discoverer
+2026-12-04 21:32:45.794906 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/msedge
+2026-12-04 21:32:45.805082 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/mobiletrackers_windows
+2026-12-04 21:32:45.810479 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/mobiletrackers_list
+2026-12-04 21:32:45.825891 [ERROR] [AbstractCommand.cc:401] CUID#291 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/cname-cloaking-blocklist/master/domains
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/cname-cloaking-blocklist/master/domains
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.341071 [NOTICE] [RequestGroupMan.cc:424] Download GID#06b452656ce2682b not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_cname_cloaking
-2026-12-03 15:59:13.341498 [ERROR] [AbstractCommand.cc:401] CUID#292 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/no-safesearch/main/domains
+2026-12-04 21:32:45.826011 [NOTICE] [RequestGroupMan.cc:424] Download GID#fe7e4716b7ccbf81 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_cname_cloaking
+2026-12-04 21:32:45.838407 [ERROR] [AbstractCommand.cc:401] CUID#292 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/no-safesearch/main/domains
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/no-safesearch/main/domains
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.341578 [NOTICE] [RequestGroupMan.cc:424] Download GID#dc8a9f87d9be3d69 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_no_safesearch
-2026-12-03 15:59:13.348033 [ERROR] [AbstractCommand.cc:401] CUID#293 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/alexa
+2026-12-04 21:32:45.838526 [NOTICE] [RequestGroupMan.cc:424] Download GID#5d51fb80e8cc162f not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_no_safesearch
+2026-12-04 21:32:45.845535 [ERROR] [AbstractCommand.cc:401] CUID#293 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/alexa
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/alexa
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.348184 [NOTICE] [RequestGroupMan.cc:424] Download GID#f208dd680b8a2b92 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_alexa
-2026-12-03 15:59:13.351687 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/mochifilter_dns
-2026-12-03 15:59:13.364349 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/neo23x0
-2026-12-03 15:59:13.368989 [ERROR] [AbstractCommand.cc:401] CUID#294 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/apple
+2026-12-04 21:32:45.845667 [NOTICE] [RequestGroupMan.cc:424] Download GID#62f2919db38ff5ed not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_alexa
+2026-12-04 21:32:45.852049 [ERROR] [AbstractCommand.cc:401] CUID#294 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/apple
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/apple
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.369043 [NOTICE] [RequestGroupMan.cc:424] Download GID#f3a42ea0e4b06528 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_apple
-2026-12-03 15:59:13.371363 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/mobiletrackers_windows
-2026-12-03 15:59:13.373253 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/mobiletrackers_list
-2026-12-03 15:59:13.374908 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/malsilo
-2026-12-03 15:59:13.386845 [ERROR] [AbstractCommand.cc:401] CUID#295 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/huawei
+2026-12-04 21:32:45.852144 [NOTICE] [RequestGroupMan.cc:424] Download GID#4c904c86795049ef not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_apple
+2026-12-04 21:32:45.858425 [ERROR] [AbstractCommand.cc:401] CUID#295 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/huawei
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/huawei
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.386910 [NOTICE] [RequestGroupMan.cc:424] Download GID#debfc31971f6ebae not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_huawei
-2026-12-03 15:59:13.391355 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/nocoin
-2026-12-03 15:59:13.414184 [ERROR] [AbstractCommand.cc:401] CUID#297 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/samsung
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/samsung
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.414269 [NOTICE] [RequestGroupMan.cc:424] Download GID#41d0b3bcb8b4cf07 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_samsung
-2026-12-03 15:59:13.416792 [ERROR] [AbstractCommand.cc:401] CUID#296 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/roku
+2026-12-04 21:32:45.858554 [NOTICE] [RequestGroupMan.cc:424] Download GID#0434ade815e8855c not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_huawei
+2026-12-04 21:32:45.859248 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/mochifilter_dns
+2026-12-04 21:32:45.863845 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/neo23x0
+2026-12-04 21:32:45.868353 [ERROR] [AbstractCommand.cc:401] CUID#296 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/roku
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/roku
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.416876 [NOTICE] [RequestGroupMan.cc:424] Download GID#94e71a9e9bce0e6a not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_roku
-2026-12-03 15:59:13.417586 [ERROR] [AbstractCommand.cc:401] CUID#299 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/windows
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/windows
+2026-12-04 21:32:45.868527 [NOTICE] [RequestGroupMan.cc:424] Download GID#13699d20247ee40b not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_roku
+2026-12-04 21:32:45.886117 [ERROR] [AbstractCommand.cc:401] CUID#297 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/samsung
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/samsung
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.417667 [NOTICE] [RequestGroupMan.cc:424] Download GID#04e20e052dc2631a not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_windows
-2026-12-03 15:59:13.438185 [ERROR] [AbstractCommand.cc:401] CUID#300 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/xiaomi
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/xiaomi
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.438250 [NOTICE] [RequestGroupMan.cc:424] Download GID#44b24d5edee5fb17 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_xiaomi
-2026-12-03 15:59:13.447767 [ERROR] [AbstractCommand.cc:401] CUID#298 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/sonos
+2026-12-04 21:32:45.886230 [NOTICE] [RequestGroupMan.cc:424] Download GID#e2bd6331fc9564c7 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_samsung
+2026-12-04 21:32:45.894904 [ERROR] [AbstractCommand.cc:401] CUID#298 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/sonos
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/sonos
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.447869 [NOTICE] [RequestGroupMan.cc:424] Download GID#517b3d5130bcf197 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/nextdns_tracking_sonos
-2026-12-03 15:59:13.531262 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/nolovia_government
-2026-12-03 15:59:13.537521 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/no_qanon
-2026-12-03 15:59:13.548207 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/migueldemoura_malware
-2026-12-03 15:59:13.553402 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/openphish
-2026-12-03 15:59:13.618125 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/majkiit_hole_cert
-2026-12-03 15:59:13.624204 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/notrack_annoyance
-2026-12-03 15:59:13.625201 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/not_on_my_shift
-2026-12-03 15:59:13.628719 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/perflyst_amazon_fire_tv
-2026-12-03 15:59:13.632870 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/perflyst_smart_tv
-2026-12-03 15:59:13.636017 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/perflyst_android_tracking
-2026-12-03 15:59:13.642229 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishfort
-2026-12-03 15:59:13.698226 [ERROR] [AbstractCommand.cc:401] CUID#284 - Download aborted. URI=https://mirai.security.gives/data/ip_list.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://mirai.security.gives/data/ip_list.txt
+2026-12-04 21:32:45.894998 [NOTICE] [RequestGroupMan.cc:424] Download GID#b9e54cbe23a92413 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_sonos
+2026-12-04 21:32:45.907362 [ERROR] [AbstractCommand.cc:401] CUID#300 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/xiaomi
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/xiaomi
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:13.698286 [NOTICE] [RequestGroupMan.cc:424] Download GID#bfa5a6c60f5d1c7b not complete: /tmp/tmp.hlVym1BYHt/BLOCK/mirai_tracker
-2026-12-03 15:59:13.725250 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/perflyst_session_replay
-2026-12-03 15:59:13.740376 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/notrack_malware
-2026-12-03 15:59:13.746403 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishing_db_add_domain
-2026-12-03 15:59:13.787774 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/notrack_trackers
-2026-12-03 15:59:13.807989 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ph00lt0
-2026-12-03 15:59:13.809792 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/makopi
-2026-12-03 15:59:13.812237 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/notrack_tracker_radar
-2026-12-03 15:59:13.843758 [ERROR] [AbstractCommand.cc:349] CUID#325 - Download aborted. URI=https://phishstats.info/phish_score.csv
-Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://phishstats.info/phish_score.csv
-  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
-2026-12-03 15:59:13.843778 [NOTICE] [RequestGroupMan.cc:424] Download GID#9f1ae88bb14a3562 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishstats
-2026-12-03 15:59:13.899329 [ERROR] [AbstractCommand.cc:349] CUID#304 - Download aborted. URI=https://codeberg.org/allendema/NoPlayList/raw/branch/main/NoPlayList.txt
+2026-12-04 21:32:45.907460 [NOTICE] [RequestGroupMan.cc:424] Download GID#87c5a1d89b7a41fa not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_xiaomi
+2026-12-04 21:32:45.909405 [ERROR] [AbstractCommand.cc:401] CUID#299 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/windows
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/windows
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:32:45.909528 [NOTICE] [RequestGroupMan.cc:424] Download GID#de0afb790ce1fcfa not complete: /tmp/tmp.XnuW6KGG09/BLOCK/nextdns_tracking_windows
+2026-12-04 21:32:45.911698 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/malsilo
+2026-12-04 21:32:45.914803 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/nocoin
+2026-12-04 21:32:45.945400 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/nolovia_government
+2026-12-04 21:32:45.951108 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/no_qanon
+2026-12-04 21:32:45.954667 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/openphish
+2026-12-04 21:32:46.016382 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/majkiit_hole_cert
+2026-12-04 21:32:46.021105 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/not_on_my_shift
+2026-12-04 21:32:46.026301 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/migueldemoura_malware
+2026-12-04 21:32:46.029967 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/perflyst_amazon_fire_tv
+2026-12-04 21:32:46.034657 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/perflyst_android_tracking
+2026-12-04 21:32:46.093750 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/notrack_malware
+2026-12-04 21:32:46.097198 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/perflyst_smart_tv
+2026-12-04 21:32:46.108420 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/perflyst_session_replay
+2026-12-04 21:32:46.113478 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishfort
+2026-12-04 21:32:46.168583 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/notrack_tracker_radar
+2026-12-04 21:32:46.197804 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ph00lt0
+2026-12-04 21:32:46.240060 [ERROR] [AbstractCommand.cc:349] CUID#304 - Download aborted. URI=https://codeberg.org/allendema/NoPlayList/raw/branch/main/NoPlayList.txt
 Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://codeberg.org/allendema/NoPlayList/raw/branch/main/NoPlayList.txt
   -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
-2026-12-03 15:59:14.117518 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/honeynet_asia_bruteforce_ssh
-2026-12-03 15:59:14.121260 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/noplaylist
-2026-12-03 15:59:14.141919 [NOTICE] [HttpResponse.cc:168] CUID#326 - Redirecting to https://cdn.phishtank.com/datadumps/verified_online.csv?Expires=1796313564&Signature=PeCMtlj4eaUuNEqo~qNHovfLbjwPfG4m-OU7hUK4WD0ElQDgIV-S39H~Xpuwu2cBo6y0azu8-ho-eBhEVRqN0nMfsdpGVpH16GSuXHkEC4q-1NmR8RmrU4t1dVRVoBf9CeyJwj6Puk3N4eolbjGgLYEH4xwHwvhgefRrc-DKYpfJSIKATjDvC4MLave-bL3YMrGVjGen2IJ5E9kkkcqqhudwyc012Ffp1pXw0ohnJscRmFGKXE4bhIfITQmg4tuWMYowqcM1RcQiTXDG2aiBb04y4JOBjbTeEGtQXbPUVdjqpaDKl78NDe4lkH-QmLX62lPU0uhjDPfEqFZXbVEvjQ__&Key-Pair-Id=APKAILB45UG3RB4CSOJA
-2026-12-03 15:59:14.142706 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/npc_hosts
-2026-12-03 15:59:14.146078 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/opendbl_cisco_talos
-2026-12-03 15:59:14.156668 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishunt
-2026-12-03 15:59:14.190662 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/privacy_badger
-2026-12-03 15:59:14.210106 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/palemoon
-2026-12-03 15:59:14.322775 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/honeynet_asia_url
-2026-12-03 15:59:14.418821 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/orthrus_blocklist
-2026-12-03 15:59:14.428577 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishing_army
-2026-12-03 15:59:14.527651 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_fake_science
-2026-12-03 15:59:14.573138 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rooneymcnibnug_snafu
-2026-12-03 15:59:14.636674 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_ms_office
-2026-12-03 15:59:14.729444 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/quantum_part_2
-2026-12-03 15:59:14.730833 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_ms_telemetry
-2026-12-03 15:59:14.788973 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/qme
-2026-12-03 15:59:14.860741 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishtank
-2026-12-03 15:59:14.949022 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rolist2
-2026-12-03 15:59:14.975044 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rolist
-2026-12-03 15:59:15.029594 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_corona
-2026-12-03 15:59:15.054710 [ERROR] [AbstractCommand.cc:401] CUID#372 - Download aborted. URI=https://raw.githubusercontent.com/no-cmyk/Search-Engine-Spam-Blocklist/master/blocklist.txt
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/no-cmyk/Search-Engine-Spam-Blocklist/master/blocklist.txt
+2026-12-04 21:32:46.247728 [ERROR] [AbstractCommand.cc:401] CUID#284 - Download aborted. URI=https://mirai.security.gives/data/ip_list.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://mirai.security.gives/data/ip_list.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:15.054791 [NOTICE] [RequestGroupMan.cc:424] Download GID#3676f6f5f06c8820 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/search_engine_spam
-2026-12-03 15:59:15.185395 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_phishing
-2026-12-03 15:59:15.186092 [ERROR] [AbstractCommand.cc:401] CUID#336 - Download aborted. URI=https://rescure.me/covid.txt
+2026-12-04 21:32:46.247875 [NOTICE] [RequestGroupMan.cc:424] Download GID#372332910367d7ab not complete: /tmp/tmp.XnuW6KGG09/BLOCK/mirai_tracker
+2026-12-04 21:32:46.258569 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishing_db_add_domain
+2026-12-04 21:32:46.261408 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/notrack_annoyance
+2026-12-04 21:32:46.324057 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/noplaylist
+2026-12-04 21:32:46.337119 [NOTICE] [HttpResponse.cc:168] CUID#327 - Redirecting to https://cdn.phishtank.com/datadumps/verified_online.csv?Expires=1796419860&Signature=pKM6GYQ2gASwh6VzkXb4Ox85RVhJYmprXlLlVeYh4E54-iEFmwrZCaPZ619AuwDYPsZpyT8E26YZRjp5DHXVwH123IJpDlUb9vpGDGkH-hLjXkq-6twTM71RWWK~KqMRKhPkX9AC89sma~K9Vg99ZqfJfRQkoxDi6fwSnpt9Fzg1L5af3kZbGLm9tbtnPJEyaP7fhpyham1O9S9SdlW7Cbq04XiBLB79in8~DWt2QW-NGBWChI47Ze5nIvSd88UhEvK6AnDy-EiXjKOyUmmjmlCU8gEDfuC~CADsZQYxz5J-oxR1ImMUO1Sk2B~y1cc2rmnvhqtbYO754dA6-2OB-g__&Key-Pair-Id=APKAILB45UG3RB4CSOJA
+2026-12-04 21:32:46.345938 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/opendbl_cisco_talos
+2026-12-04 21:32:46.406712 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishunt
+2026-12-04 21:32:46.455021 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/makopi
+2026-12-04 21:32:46.481755 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/palemoon
+2026-12-04 21:32:46.488904 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/orthrus_blocklist
+2026-12-04 21:32:46.540941 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/privacy_badger
+2026-12-04 21:32:46.546982 [ERROR] [AbstractCommand.cc:349] CUID#326 - Download aborted. URI=https://phishstats.info/phish_score.csv
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://phishstats.info/phish_score.csv
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=410
+2026-12-04 21:32:46.547400 [NOTICE] [RequestGroupMan.cc:424] Download GID#2a5b0d04ad20ce91 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishstats
+2026-12-04 21:32:46.567075 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishtank
+2026-12-04 21:32:46.703283 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/npc_hosts
+2026-12-04 21:32:46.743424 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/notrack_trackers
+2026-12-04 21:32:47.061137 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/quantum_part_2
+2026-12-04 21:32:47.191353 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishing_army
+2026-12-04 21:32:47.234845 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rooneymcnibnug_snafu
+2026-12-04 21:32:47.296765 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/honeynet_asia_url
+2026-12-04 21:32:47.316015 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/honeynet_asia_bruteforce_ssh
+2026-12-04 21:32:47.350355 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rolist
+2026-12-04 21:32:47.404455 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/quantum_part_1
+2026-12-04 21:32:47.406128 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/qme
+2026-12-04 21:32:47.407302 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_ms_office
+2026-12-04 21:32:47.408058 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_ms_telemetry
+2026-12-04 21:32:47.412108 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_fake_science
+2026-12-04 21:32:47.416179 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/pop3gropers
+2026-12-04 21:32:47.452457 [ERROR] [AbstractCommand.cc:401] CUID#336 - Download aborted. URI=https://rescure.me/covid.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://rescure.me/covid.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:15.186225 [ERROR] [AbstractCommand.cc:401] CUID#337 - Download aborted. URI=https://rescure.me/rescure_domain_blacklist.txt
+2026-12-04 21:32:47.452563 [NOTICE] [RequestGroupMan.cc:424] Download GID#3e270481058b9e0b not complete: /tmp/tmp.XnuW6KGG09/BLOCK/rescure_covid
+2026-12-04 21:32:47.467538 [ERROR] [AbstractCommand.cc:401] CUID#337 - Download aborted. URI=https://rescure.me/rescure_domain_blacklist.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://rescure.me/rescure_domain_blacklist.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:15.186435 [ERROR] [AbstractCommand.cc:401] CUID#358 - Download aborted. URI=https://rescure.me/rescure_blacklist.txt
+2026-12-04 21:32:47.470121 [NOTICE] [RequestGroupMan.cc:424] Download GID#bbf1ffde8ce69a51 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/rescure_malicious_domains
+2026-12-04 21:32:47.488657 [ERROR] [AbstractCommand.cc:401] CUID#372 - Download aborted. URI=https://raw.githubusercontent.com/no-cmyk/Search-Engine-Spam-Blocklist/master/blocklist.txt
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/no-cmyk/Search-Engine-Spam-Blocklist/master/blocklist.txt
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:32:47.488746 [NOTICE] [RequestGroupMan.cc:424] Download GID#2bb4949e523fcc31 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/search_engine_spam
+2026-12-04 21:32:47.537712 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rolist2
+2026-12-04 21:32:47.551728 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rutgers
+2026-12-04 21:32:47.560838 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/shady_hosts
+2026-12-04 21:32:47.583315 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/red_flag_domains
+2026-12-04 21:32:47.588472 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/scafroglia93
+2026-12-04 21:32:47.608385 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/sinfonietta_porn
+2026-12-04 21:32:47.611748 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_phishing
+2026-12-04 21:32:47.619635 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/sinfonietta_gambling
+2026-12-04 21:32:47.646004 [ERROR] [AbstractCommand.cc:401] CUID#351 - Download aborted. URI=https://rescure.me/rescure_blacklist.txt
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://rescure.me/rescure_blacklist.txt
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 15:59:15.187050 [NOTICE] [RequestGroupMan.cc:424] Download GID#35b8b87acc2f9ed9 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/rescure_covid
-2026-12-03 15:59:15.187060 [NOTICE] [RequestGroupMan.cc:424] Download GID#3ff727b941f38407 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/rescure_malicious_domains
-2026-12-03 15:59:15.187068 [NOTICE] [RequestGroupMan.cc:424] Download GID#28341be63a259461 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/rescure_malicious_ips
-2026-12-03 15:59:15.199405 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/shady_hosts
-2026-12-03 15:59:15.200631 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rutgers
-2026-12-03 15:59:15.213601 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/snota418
-2026-12-03 15:59:15.218880 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/scafroglia93
-2026-12-03 15:59:15.279886 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rpilist_notserious
-2026-12-03 15:59:15.282403 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/sinfonietta_gambling
-2026-12-03 15:59:15.288915 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/sinfonietta_snuff
-2026-12-03 15:59:15.305396 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/sinfonietta_porn
-2026-12-03 15:59:15.318101 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/spam404
-2026-12-03 15:59:15.331242 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/soteria_nou_ads
-2026-12-03 15:59:15.365182 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/pop3gropers
-2026-12-03 15:59:15.379124 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/soteria_nou_analytics
-2026-12-03 15:59:15.382828 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/soteria_nou_fake
-2026-12-03 15:59:15.390481 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stalkerware_indicators
-2026-12-03 15:59:15.394171 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/soteria_nou_enrichments
-2026-12-03 15:59:15.403076 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/soteria_nou_widgets
-2026-12-03 15:59:15.404025 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/spamhouse_drop_v6
-2026-12-03 15:59:15.407063 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/spamhouse_edrop
-2026-12-03 15:59:15.416965 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/spamhouse_drop
-2026-12-03 15:59:15.886412 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/quantum_part_1
-2026-12-03 15:59:15.887681 [ERROR] [AbstractCommand.cc:349] CUID#370 - Download aborted. URI=https://sblam.com/blacklist.txt
+2026-12-04 21:32:47.646134 [NOTICE] [RequestGroupMan.cc:424] Download GID#daef7c15a3175284 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/rescure_malicious_ips
+2026-12-04 21:32:47.657082 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/sinfonietta_snuff
+2026-12-04 21:32:47.689848 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/soteria_nou_ads
+2026-12-04 21:32:47.726190 [NOTICE] [HttpResponse.cc:168] CUID#379 - Redirecting to https://www.snort.org/downloads/ip-block-list/terms
+2026-12-04 21:32:47.727358 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/snota418
+2026-12-04 21:32:47.734140 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/soteria_nou_analytics
+2026-12-04 21:32:47.759912 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/soteria_nou_widgets
+2026-12-04 21:32:47.760839 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/spam404
+2026-12-04 21:32:47.763070 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/soteria_nou_enrichments
+2026-12-04 21:32:47.767893 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stalkerware_indicators
+2026-12-04 21:32:47.787489 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/spamhouse_drop
+2026-12-04 21:32:47.788624 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/spamhouse_edrop
+2026-12-04 21:32:47.793727 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/spamhouse_drop_v6
+2026-12-04 21:32:47.797480 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stevenblack
+2026-12-04 21:32:47.799740 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/soteria_nou_fake
+2026-12-04 21:32:47.806814 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/snort_blocklist
+2026-12-04 21:32:47.831541 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_corona
+2026-12-04 21:32:47.884371 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stonecrusher_fake_shops
+2026-12-04 21:32:47.889807 [ERROR] [AbstractCommand.cc:349] CUID#370 - Download aborted. URI=https://sblam.com/blacklist.txt
 Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://sblam.com/blacklist.txt
   -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure:  `not signed by known authorities or invalid' `issuer is not known' `expired'
-2026-12-03 15:59:15.888372 [NOTICE] [RequestGroupMan.cc:424] Download GID#23bde68ca94c1920 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/sblam
-2026-12-03 15:59:15.890262 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stonecrusher_problematic_shops
-2026-12-03 15:59:15.890627 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stonecrusher_pseudoscience
-2026-12-03 15:59:15.892742 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stonecrusher_streaming
-2026-12-03 15:59:15.893973 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stevenblack
-2026-12-03 15:59:15.894200 [NOTICE] [HttpResponse.cc:168] CUID#379 - Redirecting to https://www.snort.org/downloads/ip-block-list/terms
-2026-12-03 15:59:15.895051 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stonecrusher_fake_shops
-2026-12-03 15:59:15.900281 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/red_flag_domains
-2026-12-03 15:59:15.902843 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stonecrusher_watchlist
-2026-12-03 15:59:15.985784 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thailand_telecommunications_sector_honeypot
-2026-12-03 15:59:15.988410 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thailand_telecommunications_sector_rats
-2026-12-03 15:59:15.989067 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stopforumspam_ips
-2026-12-03 15:59:16.000219 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stopforumspam_domains
-2026-12-03 15:59:16.008340 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/th3m3_malware
-2026-12-03 15:59:16.012278 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thailand_telecommunications_sector_urls
-2026-12-03 15:59:16.063839 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/snort_blocklist
-2026-12-03 15:59:16.090804 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thailand_telecommunications_sector_recommended
-2026-12-03 15:59:16.117775 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thiojoe
-2026-12-03 15:59:16.179597 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/thedumbterminal
-2026-12-03 15:59:16.180697 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tiuxo_ads
-2026-12-03 15:59:16.211054 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tiuxo_porn
-2026-12-03 15:59:16.251295 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/t145_domain_blacklist
-2026-12-03 15:59:16.281888 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tiuxo_social
-2026-12-03 15:59:16.314295 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tiuxo_whitelist
-2026-12-03 15:59:16.316935 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tomzuu_phishing
-2026-12-03 15:59:16.350940 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/shadowwhisperer_all
-2026-12-03 15:59:16.376367 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/tomzuu_spam
-2026-12-03 15:59:16.412511 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/trackerslist_blacklist
-2026-12-03 15:59:16.536690 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/unflac
-2026-12-03 15:59:16.538207 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/threatview_ioc_tweets
-2026-12-03 15:59:16.539479 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/threatview_high_confidence_urls
-2026-12-03 15:59:16.728555 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/threatview_c2_intel
-2026-12-03 15:59:16.792835 [NOTICE] [HttpResponse.cc:168] CUID#391 - Redirecting to https://www.sekuripy.hr/blacklist.txt
-2026-12-03 15:59:16.794471 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/shreshta
-2026-12-03 15:59:16.982690 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/threatview_high_confidence_ips
-2026-12-03 15:59:17.094364 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/vivaldi
-2026-12-03 15:59:17.149673 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ut1_stalkerware
-2026-12-03 15:59:17.159491 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/viriback
-2026-12-03 15:59:17.195413 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/wally3k
-2026-12-03 15:59:17.354359 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/taz
-2026-12-03 15:59:17.356277 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/rublacklist_ads
-2026-12-03 15:59:17.575819 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ut1_cryptojacking
-2026-12-03 15:59:17.577228 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/turris
-2026-12-03 15:59:17.631419 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windowsspyblocker_extra
-2026-12-03 15:59:17.639179 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windowsspyblocker_spy
-2026-12-03 15:59:17.696107 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windowsspyblocker_update
-2026-12-03 15:59:17.905526 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/vxvault
-2026-12-03 15:59:17.952936 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_clickbait
-2026-12-03 15:59:18.002563 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_ads
-2026-12-03 15:59:18.028885 [NOTICE] [HttpResponse.cc:168] CUID#391 - Redirecting to https://ipnoise.sekuripy.hr/7d.txt
-2026-12-03 15:59:18.044643 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_gambling
-2026-12-03 15:59:18.097332 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_iot
-2026-12-03 15:59:18.132294 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_malware
-2026-12-03 15:59:18.182706 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ut1_phishing
-2026-12-03 15:59:18.188831 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/windscribe_porn
-2026-12-03 15:59:18.199752 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/ut1_malware
-2026-12-03 15:59:18.336600 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/xiaobeita
-2026-12-03 15:59:18.398270 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/wutingfeng_global_anti_scam
-2026-12-03 15:59:18.454066 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/youslist
-2026-12-03 15:59:18.471598 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/xos_advertising
-2026-12-03 15:59:18.563267 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/winhelp
-2026-12-03 15:59:18.711835 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/stamparm
-2026-12-03 15:59:19.352764 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/threatview_high_confidence_domains
-2026-12-03 15:59:19.360316 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/yoyo_domains
-2026-12-03 15:59:19.534280 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/wutingfeng_google_safe_browsing
-2026-12-03 15:59:19.584361 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/yoyo_ips
-2026-12-03 15:59:20.192366 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/university_of_science_and_technology_of_china
-2026-12-03 15:59:22.962951 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/honeynet_asia_bruteforce_telnet
-2026-12-03 15:59:26.032177 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/pengelana
-2026-12-03 15:59:38.552281 [ERROR] [AbstractCommand.cc:377] CUID#180 - Download aborted. URI=https://labs.inquest.net/api/iocdb/list
+2026-12-04 21:32:47.889904 [NOTICE] [RequestGroupMan.cc:424] Download GID#0ad5c3367a70a767 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/sblam
+2026-12-04 21:32:47.898842 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rpilist_notserious
+2026-12-04 21:32:47.903258 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stonecrusher_streaming
+2026-12-04 21:32:47.904238 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stonecrusher_pseudoscience
+2026-12-04 21:32:47.906998 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stonecrusher_problematic_shops
+2026-12-04 21:32:47.955393 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stonecrusher_watchlist
+2026-12-04 21:32:47.977470 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stopforumspam_domains
+2026-12-04 21:32:47.980974 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stopforumspam_ips
+2026-12-04 21:32:47.990716 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/t145_domain_blacklist
+2026-12-04 21:32:47.995087 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thailand_telecommunications_sector_rats
+2026-12-04 21:32:48.000348 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thailand_telecommunications_sector_honeypot
+2026-12-04 21:32:48.021287 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/th3m3_malware
+2026-12-04 21:32:48.070551 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thiojoe
+2026-12-04 21:32:48.092817 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thedumbterminal
+2026-12-04 21:32:48.133682 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thailand_telecommunications_sector_urls
+2026-12-04 21:32:48.186388 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/thailand_telecommunications_sector_recommended
+2026-12-04 21:32:48.208345 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tiuxo_ads
+2026-12-04 21:32:48.253961 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tiuxo_porn
+2026-12-04 21:32:48.276289 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tiuxo_social
+2026-12-04 21:32:48.346616 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tiuxo_whitelist
+2026-12-04 21:32:48.352619 [NOTICE] [HttpResponse.cc:168] CUID#391 - Redirecting to https://www.sekuripy.hr/blacklist.txt
+2026-12-04 21:32:48.373554 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tomzuu_phishing
+2026-12-04 21:32:48.415900 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/threatview_ioc_tweets
+2026-12-04 21:32:48.435746 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/threatview_high_confidence_urls
+2026-12-04 21:32:48.439016 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/tomzuu_spam
+2026-12-04 21:32:48.523890 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/trackerslist_blacklist
+2026-12-04 21:32:48.530476 [NOTICE] [HttpResponse.cc:168] CUID#391 - Redirecting to https://ipnoise.sekuripy.hr/7d.txt
+2026-12-04 21:32:48.562901 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/threatview_c2_intel
+2026-12-04 21:32:48.577997 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/shadowwhisperer_all
+2026-12-04 21:32:48.580530 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/unflac
+2026-12-04 21:32:48.718392 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/threatview_high_confidence_ips
+2026-12-04 21:32:48.903668 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/shreshta
+2026-12-04 21:32:49.005214 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/rublacklist_ads
+2026-12-04 21:32:49.035981 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/stamparm
+2026-12-04 21:32:49.067445 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ut1_stalkerware
+2026-12-04 21:32:49.110548 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/viriback
+2026-12-04 21:32:49.217311 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/wally3k
+2026-12-04 21:32:49.312147 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ut1_cryptojacking
+2026-12-04 21:32:49.471496 [ERROR] [AbstractCommand.cc:349] CUID#435 - Download aborted. URI=https://ente.dev/api/blocklist/advertising
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/advertising
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.471535 [NOTICE] [RequestGroupMan.cc:424] Download GID#8ac7f8eeb875e5e2 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_ads
+2026-12-04 21:32:49.509281 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/turris
+2026-12-04 21:32:49.519458 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/taz
+2026-12-04 21:32:49.530385 [ERROR] [AbstractCommand.cc:349] CUID#436 - Download aborted. URI=https://ente.dev/api/blocklist/google-amp
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/google-amp
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.530412 [NOTICE] [RequestGroupMan.cc:424] Download GID#e7a689fa97ac7965 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_google_amp
+2026-12-04 21:32:49.575085 [ERROR] [AbstractCommand.cc:349] CUID#438 - Download aborted. URI=https://ente.dev/api/blocklist/tiktok
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/tiktok
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.575115 [NOTICE] [RequestGroupMan.cc:424] Download GID#3229fbc35eb5d608 not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_tiktok
+2026-12-04 21:32:49.578387 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windowsspyblocker_extra
+2026-12-04 21:32:49.579412 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windowsspyblocker_spy
+2026-12-04 21:32:49.631033 [ERROR] [AbstractCommand.cc:349] CUID#437 - Download aborted. URI=https://ente.dev/api/blocklist/suspicious
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/suspicious
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.631060 [NOTICE] [RequestGroupMan.cc:424] Download GID#062c758f3ffbf08a not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_suspicious
+2026-12-04 21:32:49.633922 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windowsspyblocker_update
+2026-12-04 21:32:49.703517 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/vivaldi
+2026-12-04 21:32:49.743920 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ut1_malware
+2026-12-04 21:32:49.772029 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_clickbait
+2026-12-04 21:32:49.782419 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/vxvault
+2026-12-04 21:32:49.827074 [ERROR] [AbstractCommand.cc:349] CUID#439 - Download aborted. URI=https://ente.dev/api/blocklist/tracking
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/tracking
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.827154 [NOTICE] [RequestGroupMan.cc:424] Download GID#6478e082caaa620e not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_tracking
+2026-12-04 21:32:49.827571 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_porn
+2026-12-04 21:32:49.829224 [ERROR] [AbstractCommand.cc:349] CUID#440 - Download aborted. URI=https://ente.dev/api/blocklist/tv
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ente.dev/api/blocklist/tv
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-04 21:32:49.829244 [NOTICE] [RequestGroupMan.cc:424] Download GID#a3712aebcfd6735a not complete: /tmp/tmp.XnuW6KGG09/BLOCK/willie_tv
+2026-12-04 21:32:49.834287 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_gambling
+2026-12-04 21:32:49.859118 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/ut1_phishing
+2026-12-04 21:32:49.881955 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_ads
+2026-12-04 21:32:49.883033 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_iot
+2026-12-04 21:32:49.891013 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/wutingfeng_global_anti_scam
+2026-12-04 21:32:49.892191 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/youslist
+2026-12-04 21:32:49.900665 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/windscribe_malware
+2026-12-04 21:32:49.940387 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/xiaobeita
+2026-12-04 21:32:49.940867 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/xos_advertising
+2026-12-04 21:32:50.205712 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/winhelp
+2026-12-04 21:32:50.413689 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/voipbl
+2026-12-04 21:32:50.438636 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/yoyo_domains
+2026-12-04 21:32:50.465853 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/threatview_high_confidence_domains
+2026-12-04 21:32:50.665132 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/yoyo_ips
+2026-12-04 21:32:50.865571 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/wutingfeng_google_safe_browsing
+2026-12-04 21:32:51.183576 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/zitstif_firewall
+2026-12-04 21:32:52.607095 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/university_of_science_and_technology_of_china
+2026-12-04 21:32:55.378512 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/honeynet_asia_bruteforce_telnet
+2026-12-04 21:32:56.119328 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/pengelana
+2026-12-04 21:33:09.410548 [ERROR] [AbstractCommand.cc:377] CUID#180 - Download aborted. URI=https://labs.inquest.net/api/iocdb/list
 Exception: [HttpConnection.cc:156] errorCode=1 Got EOF from the server.
-2026-12-03 15:59:38.552394 [NOTICE] [RequestGroupMan.cc:424] Download GID#667d050674c68d38 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/inquest
-2026-12-03 15:59:40.189700 [ERROR] [AbstractCommand.cc:377] CUID#334 - Download aborted. URI=https://labs.inquest.net/api/iocdb/list
+2026-12-04 21:33:09.410750 [NOTICE] [RequestGroupMan.cc:424] Download GID#ee2bfa4f9415cb1e not complete: /tmp/tmp.XnuW6KGG09/BLOCK/inquest
+2026-12-04 21:33:11.822591 [ERROR] [AbstractCommand.cc:377] CUID#334 - Download aborted. URI=https://labs.inquest.net/api/iocdb/list
 Exception: [HttpConnection.cc:156] errorCode=1 Got EOF from the server.
-2026-12-03 15:59:40.189820 [NOTICE] [RequestGroupMan.cc:424] Download GID#eb82a521b7303967 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/quantumultx_advertising
-2026-12-03 15:59:44.654212 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/voipbl
-2026-12-03 16:00:18.405293 [ERROR] [AbstractCommand.cc:377] CUID#324 - Download aborted. URI=https://phish.co.za/latest/ALL-phishing-domains.tar.gz
+2026-12-04 21:33:11.822731 [NOTICE] [RequestGroupMan.cc:424] Download GID#869785f20b70b7ff not complete: /tmp/tmp.XnuW6KGG09/BLOCK/quantumultx_advertising
+2026-12-04 21:33:20.871998 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/zitstif_shame
+2026-12-04 21:33:27.492415 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/zitstif_waf
+2026-12-04 21:33:27.601162 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/zitstif_scamalytics
+2026-12-04 21:33:50.030973 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/abuse_ch_sslbl
+2026-12-04 21:33:50.373767 [ERROR] [AbstractCommand.cc:377] CUID#324 - Download aborted. URI=https://phish.co.za/latest/ALL-phishing-domains.tar.gz
 Exception: [HttpSkipResponseCommand.cc:228] errorCode=29 The response status is not successful. status=503
-2026-12-03 16:00:18.405341 [NOTICE] [RequestGroupMan.cc:424] Download GID#5102af56e35a1eea not complete: /tmp/tmp.hlVym1BYHt/BLOCK/phishing_db_all_domains
-2026-12-03 16:01:43.144773 [ERROR] [AbstractCommand.cc:377] CUID#100 - Download aborted. URI=https://osint.digitalside.it/Threat-Intel/lists/latestips.txt
+2026-12-04 21:33:50.373834 [NOTICE] [RequestGroupMan.cc:424] Download GID#62bf87e7b900369d not complete: /tmp/tmp.XnuW6KGG09/BLOCK/phishing_db_all_domains
+2026-12-04 21:35:14.470362 [ERROR] [AbstractCommand.cc:377] CUID#99 - Download aborted. URI=https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt
 Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:43.315003 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/BLOCK/digitalside_ips
-2026-12-03 16:01:50.322636 [ERROR] [AbstractCommand.cc:377] CUID#435 - Download aborted. URI=https://ente.dev/api/blocklist/advertising
+2026-12-04 21:35:14.470469 [ERROR] [AbstractCommand.cc:377] CUID#100 - Download aborted. URI=https://osint.digitalside.it/Threat-Intel/lists/latestips.txt
 Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322728 [ERROR] [AbstractCommand.cc:377] CUID#436 - Download aborted. URI=https://ente.dev/api/blocklist/google-amp
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322750 [ERROR] [AbstractCommand.cc:377] CUID#437 - Download aborted. URI=https://ente.dev/api/blocklist/suspicious
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322768 [ERROR] [AbstractCommand.cc:377] CUID#438 - Download aborted. URI=https://ente.dev/api/blocklist/tiktok
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322785 [ERROR] [AbstractCommand.cc:377] CUID#439 - Download aborted. URI=https://ente.dev/api/blocklist/tracking
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322803 [ERROR] [AbstractCommand.cc:377] CUID#440 - Download aborted. URI=https://ente.dev/api/blocklist/tv
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322827 [ERROR] [AbstractCommand.cc:377] CUID#458 - Download aborted. URI=http://zitstif.no-ip.org/Firewallwaf.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322911 [ERROR] [AbstractCommand.cc:377] CUID#459 - Download aborted. URI=http://zitstif.com/scamIps.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:50.322941 [NOTICE] [RequestGroupMan.cc:424] Download GID#ba39b4d276574afe not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_ads
-2026-12-03 16:01:50.322952 [NOTICE] [RequestGroupMan.cc:424] Download GID#194f332f0f6d4b99 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_google_amp
-2026-12-03 16:01:50.322958 [NOTICE] [RequestGroupMan.cc:424] Download GID#ae3172fb67970087 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_suspicious
-2026-12-03 16:01:50.322964 [NOTICE] [RequestGroupMan.cc:424] Download GID#949056c71db10258 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_tiktok
-2026-12-03 16:01:50.322969 [NOTICE] [RequestGroupMan.cc:424] Download GID#7b2f17e110efe22c not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_tracking
-2026-12-03 16:01:50.322974 [NOTICE] [RequestGroupMan.cc:424] Download GID#4c81a5e76fbee535 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/willie_tv
-2026-12-03 16:01:51.395252 [ERROR] [AbstractCommand.cc:377] CUID#460 - Download aborted. URI=http://zitstif.com/zit_shame_list.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:01:51.395400 [ERROR] [AbstractCommand.cc:377] CUID#461 - Download aborted. URI=http://zitstif.no-ip.org/WAFips.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:04:21.250118 [ERROR] [AbstractCommand.cc:377] CUID#463 - Download aborted. URI=http://zitstif.com/Firewallwaf.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:04:21.250272 [ERROR] [AbstractCommand.cc:377] CUID#464 - Download aborted. URI=http://zitstif.no-ip.org/scamIps.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:04:21.250304 [NOTICE] [RequestGroupMan.cc:424] Download GID#efe37eb5c4689fb2 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/zitstif_firewall
-2026-12-03 16:04:21.250326 [NOTICE] [RequestGroupMan.cc:424] Download GID#68126d1cbed906f5 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/zitstif_scamalytics
-2026-12-03 16:04:22.251443 [ERROR] [AbstractCommand.cc:377] CUID#465 - Download aborted. URI=http://zitstif.no-ip.org/zit_shame_list.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:04:22.251588 [ERROR] [AbstractCommand.cc:377] CUID#466 - Download aborted. URI=http://zitstif.com/WAFips.txt
-Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
-2026-12-03 16:04:22.251650 [NOTICE] [RequestGroupMan.cc:424] Download GID#3f6fe5e0e3beeef0 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/zitstif_shame
-2026-12-03 16:04:22.251670 [NOTICE] [RequestGroupMan.cc:424] Download GID#2953342839809727 not complete: /tmp/tmp.hlVym1BYHt/BLOCK/zitstif_waf
-2026-12-03 16:04:22.252324 [NOTICE] [ServerStatMan.cc:110] ServerStat file logs/server-stats.txt saved successfully.
-2026-12-03 16:12:39.774041 [NOTICE] [Context.cc:310] Downloading 39 item(s)
-2026-12-03 16:12:39.781861 [NOTICE] [ServerStatMan.cc:230] ServerStat file logs/server-stats.txt loaded successfully.
-2026-12-03 16:12:39.827794 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/ACL4SSR_whitelist
-2026-12-03 16:12:39.838902 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/anudeep_whitelist
-2026-12-03 16:12:39.900284 [ERROR] [AbstractCommand.cc:401] CUID#25 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/vpn
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/vpn
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 16:12:39.900421 [NOTICE] [RequestGroupMan.cc:424] Download GID#fcce7ca879950237 not complete: /tmp/tmp.hlVym1BYHt/ALLOW/nextdns_vpn_bypass
-2026-12-03 16:12:39.909207 [ERROR] [AbstractCommand.cc:401] CUID#24 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/tor
-Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/tor
-  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 16:12:39.909279 [NOTICE] [RequestGroupMan.cc:424] Download GID#01852e9aad08be44 not complete: /tmp/tmp.hlVym1BYHt/ALLOW/nextdns_tor_bypass
-2026-12-03 16:12:39.912644 [ERROR] [AbstractCommand.cc:401] CUID#23 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/linux
+2026-12-04 21:35:14.537547 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/digitalside_domains
+2026-12-04 21:35:14.564057 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/BLOCK/digitalside_ips
+2026-12-04 21:35:14.564619 [NOTICE] [ServerStatMan.cc:110] ServerStat file logs/server-stats.txt saved successfully.
+2026-12-04 21:42:43.271930 [NOTICE] [Context.cc:310] Downloading 39 item(s)
+2026-12-04 21:42:43.281530 [NOTICE] [ServerStatMan.cc:230] ServerStat file logs/server-stats.txt loaded successfully.
+2026-12-04 21:42:43.356191 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/ACL4SSR_whitelist
+2026-12-04 21:42:43.360559 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/additional_hosts_github
+2026-12-04 21:42:43.376676 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/1hosts_staged_exclusions
+2026-12-04 21:42:43.377071 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/additional_hosts_duckduckgo
+2026-12-04 21:42:43.384391 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/1hosts_official_exclusions
+2026-12-04 21:42:43.411733 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/anudeep_whitelist
+2026-12-04 21:42:43.428521 [ERROR] [AbstractCommand.cc:401] CUID#23 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/linux
 Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/linux
   -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
-2026-12-03 16:12:39.912719 [NOTICE] [RequestGroupMan.cc:424] Download GID#efca670e65b18cea not complete: /tmp/tmp.hlVym1BYHt/ALLOW/nextdns_linux_bypass
-2026-12-03 16:12:39.919379 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/1hosts_staged_exclusions
-2026-12-03 16:12:39.919698 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/additional_hosts_github
-2026-12-03 16:12:40.180409 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/c2_intel_vpns
-2026-12-03 16:12:40.183475 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/additional_hosts_duckduckgo
-2026-12-03 16:12:40.183753 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/quindecim_allowlist
-2026-12-03 16:12:40.184880 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/cryptoscamdb_whitelist
-2026-12-03 16:12:40.185143 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/phishing_db_falsepositives
-2026-12-03 16:12:40.186987 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/sefinek_whitelist
-2026-12-03 16:12:40.201788 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/hipo_universities
-2026-12-03 16:12:40.205202 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/notracking_whitelist
-2026-12-03 16:12:40.208869 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/1hosts_official_exclusions
-2026-12-03 16:12:40.214801 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/github_meta
-2026-12-03 16:12:40.221023 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/notracking_dead
-2026-12-03 16:12:40.227797 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/xiu2_best_trackers
-2026-12-03 16:12:40.277777 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/shadowwhisperer_cryptocurrency
-2026-12-03 16:12:40.311818 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/trackerslist_best_ips
-2026-12-03 16:12:40.336554 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/cymru_ipv4_bogons
-2026-12-03 16:12:40.346329 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/trackerslist_best_domains
-2026-12-03 16:12:40.364825 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/shadowwhisperer_whitelist
-2026-12-03 16:12:40.366717 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/xiu2_blacklist
-2026-12-03 16:12:40.369760 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/t145_domain_whitelist
-2026-12-03 16:12:40.378933 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/t145_cidr_whitelist
-2026-12-03 16:12:40.435534 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/newtrackon
-2026-12-03 16:12:40.639323 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/cymru_ipv6_bogons
-2026-12-03 16:12:40.662115 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/securedrop
-2026-12-03 16:12:40.692723 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/cidr_report
-2026-12-03 16:12:40.783715 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/metalhead
-2026-12-03 16:12:40.804538 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/ut1_sex_ed
-2026-12-03 16:12:40.884428 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/zapret_nxdomain
-2026-12-03 16:12:40.885278 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/torbulkexitlist
-2026-12-03 16:12:40.922299 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/dan_me_uk
-2026-12-03 16:12:40.954553 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/ut1_liste_bu
-2026-12-03 16:12:41.294743 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/phishing_db_inactive_domains
-2026-12-03 16:12:41.354328 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.hlVym1BYHt/ALLOW/public_dns
-2026-12-03 16:12:41.360435 [NOTICE] [ServerStatMan.cc:110] ServerStat file logs/server-stats.txt saved successfully.
+2026-12-04 21:42:43.428656 [NOTICE] [RequestGroupMan.cc:424] Download GID#7afc4bfe5980728d not complete: /tmp/tmp.XnuW6KGG09/ALLOW/nextdns_linux_bypass
+2026-12-04 21:42:43.429487 [ERROR] [AbstractCommand.cc:401] CUID#24 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/tor
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/tor
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:42:43.429558 [NOTICE] [RequestGroupMan.cc:424] Download GID#72156dd6b94f63d7 not complete: /tmp/tmp.XnuW6KGG09/ALLOW/nextdns_tor_bypass
+2026-12-04 21:42:43.439124 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/cymru_ipv4_bogons
+2026-12-04 21:42:43.441075 [ERROR] [AbstractCommand.cc:401] CUID#25 - Download aborted. URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/vpn
+Exception: [AbstractCommand.cc:403] errorCode=4 URI=https://raw.githubusercontent.com/nextdns/dns-bypass-methods/main/vpn
+  -> [RequestGroup.cc:1266] errorCode=4 Reached max-file-not-found count=1
+2026-12-04 21:42:43.441180 [NOTICE] [RequestGroupMan.cc:424] Download GID#fa09dcff13df889c not complete: /tmp/tmp.XnuW6KGG09/ALLOW/nextdns_vpn_bypass
+2026-12-04 21:42:43.474497 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/c2_intel_vpns
+2026-12-04 21:42:43.478828 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/phishing_db_falsepositives
+2026-12-04 21:42:43.483397 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/cymru_ipv6_bogons
+2026-12-04 21:42:43.486923 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/cryptoscamdb_whitelist
+2026-12-04 21:42:43.495723 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/trackerslist_best_domains
+2026-12-04 21:42:43.496523 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/shadowwhisperer_cryptocurrency
+2026-12-04 21:42:43.503525 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/notracking_whitelist
+2026-12-04 21:42:43.507175 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/xiu2_best_trackers
+2026-12-04 21:42:43.508650 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/quindecim_allowlist
+2026-12-04 21:42:43.539706 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/trackerslist_best_ips
+2026-12-04 21:42:43.551463 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/t145_cidr_whitelist
+2026-12-04 21:42:43.572401 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/github_meta
+2026-12-04 21:42:43.583023 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/hipo_universities
+2026-12-04 21:42:43.583661 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/shadowwhisperer_whitelist
+2026-12-04 21:42:43.584829 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/sefinek_whitelist
+2026-12-04 21:42:43.585991 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/t145_domain_whitelist
+2026-12-04 21:42:43.590369 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/xiu2_blacklist
+2026-12-04 21:42:43.674106 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/notracking_dead
+2026-12-04 21:42:43.823041 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/newtrackon
+2026-12-04 21:42:43.871406 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/torbulkexitlist
+2026-12-04 21:42:43.946236 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/ut1_sex_ed
+2026-12-04 21:42:43.998983 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/ut1_liste_bu
+2026-12-04 21:42:44.053271 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/zapret_nxdomain
+2026-12-04 21:42:44.053827 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/securedrop
+2026-12-04 21:42:44.098642 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/dan_me_uk
+2026-12-04 21:42:44.131296 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/metalhead
+2026-12-04 21:42:44.164745 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/cidr_report
+2026-12-04 21:42:44.373320 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/public_dns
+2026-12-04 21:42:44.422972 [NOTICE] [RequestGroup.cc:1214] Download complete: /tmp/tmp.XnuW6KGG09/ALLOW/phishing_db_inactive_domains
+2026-12-04 21:42:44.423623 [NOTICE] [ServerStatMan.cc:110] ServerStat file logs/server-stats.txt saved successfully.
