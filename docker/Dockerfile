@@ -194,46 +194,20 @@ RUN npm install -g @adguard/hostlist-compiler@1.0.39; \
     npm cache clean --force; \
     rm -rf /root/.npm
 
-# https://github.com/Perl/docker-perl
-# Current wolfi no longer ships getconf, so derive the bitness from perl's
-# Config instead (perl-utils, installed by the RUN below, guarantees a perl).
-WORKDIR /usr/src/perl
-RUN apk add --no-cache --virtual .perl-build build-base curl gnutar xz perl-utils openssl-dev zlib-dev libxcrypt-dev \
-        gdbm-dev libnsl-dev util-linux-dev; \
-    curl -fsSLO https://cpan.metacpan.org/authors/id/E/EH/EHERMAN/perl-5.43.4.tar.gz; \
-    echo '75676cc02c1d4d6f4577f7fd953e07ab5d06f71cf4201753ab6e2b0ddb5a4931  perl-5.43.4.tar.gz' | sha256sum -c -; \
-    tar --strip-components=1 -xaf perl-5.43.4.tar.gz; \
-    rm perl-5.43.4.tar.gz; \
-    arch_name=$(gcc -dumpmachine); \
-    arch_bits=$(perl -MConfig -e 'print int($Config{ptrsize} * 8)'); \
-    arch_flag=$([ "${arch_bits}" = "64" ] && echo '-Duse64bitall' || echo '-Duse64bitint'); \
-    ./Configure -Darchname="${arch_name}" "${arch_flag}" -Dusethreads -Duseshrplib -Dvendorprefix=/usr/local -Dusedevel -Dversiononly=undef -des; \
-    make -j"$(nproc)"; \
-    TEST_JOBS="$(nproc)" make test_harness || true; \
-    make install; \
-    ln -sf /usr/local/bin/perl /usr/bin/perl; \
-    apk del .perl-build
+# Perl runtime and TLS stack from Wolfi's prebuilt packages: Net-SSLeay cannot
+# be built from CPAN source against OpenSSL 4 (ASN1_TIME became an incomplete
+# type, breaking 1.94 and the current 1.96 alike), while Wolfi compiles
+# perl-net-ssleay against its own OpenSSL. Verified: TLS handshakes and cpanm
+# installs work with these packages.
+RUN apk add --no-cache perl perl-net-ssleay perl-io-socket-ssl perl-app-cpanminus
 
 WORKDIR /usr/src
-RUN apk add --no-cache --virtual .cpan-build build-base openssl-dev zlib-dev libxcrypt-dev libidn2-dev libunistring-dev
-RUN curl -fsSLO https://www.cpan.org/authors/id/M/MI/MIYAGAWA/App-cpanminus-1.7047.tar.gz; \
-    echo '963e63c6e1a8725ff2f624e9086396ae150db51dd0a337c3781d09a994af05a5  App-cpanminus-1.7047.tar.gz' | sha256sum -c -; \
-    tar -xzf App-cpanminus-1.7047.tar.gz; \
-    rm App-cpanminus-1.7047.tar.gz
-
-WORKDIR /usr/src/App-cpanminus-1.7047
-RUN perl -pi -E 's{http://(www\.cpan\.org|backpan\.perl\.org|cpan\.metacpan\.org|fastapi\.metacpan\.org|cpanmetadb\.plackperl\.org)}{https://$1}g' bin/cpanm; \
-    perl -pi -E 's{try_lwp=>1}{try_lwp=>0}g' bin/cpanm; \
-    perl bin/cpanm .
+# perl-dev + toolchain for the Net::IDN::Encode XS module built below;
+# virtual packages are removed at the end of this stage.
+RUN apk add --no-cache --virtual .cpan-build build-base openssl-dev zlib-dev libxcrypt-dev libidn2-dev libunistring-dev perl-dev
 
 WORKDIR /usr/src
-RUN curl -fLO 'https://www.cpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.94.tar.gz'; \
-    echo '9d7be8a56d1bedda05c425306cc504ba134307e0c09bda4a788c98744ebcd95d  Net-SSLeay-1.94.tar.gz' | sha256sum -c -; \
-    cpanm --notest --from $PWD Net-SSLeay-1.94.tar.gz; \
-    curl -fLO 'https://www.cpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.091.tar.gz'; \
-    echo 'c5996e7335912a5c99e06bdb47ff39df309a857cbd8fd2627a021cefdb53cf54  IO-Socket-SSL-2.091.tar.gz' | sha256sum -c -; \
-    SSL_CERT_DIR=/etc/ssl/certs cpanm --from $PWD IO-Socket-SSL-2.091.tar.gz; \
-    curl -fL https://raw.githubusercontent.com/skaji/cpm/0.997017/cpm -o /usr/local/bin/cpm; \
+RUN curl -fL https://raw.githubusercontent.com/skaji/cpm/0.997017/cpm -o /usr/local/bin/cpm; \
     echo 'e3931a7d994c96f9c74b97d1b5b75a554fc4f06eadef1eca26ecc0bdcd1f2d11  /usr/local/bin/cpm' | sha256sum -c -; \
     chmod +x /usr/local/bin/cpm; \
     curl -fsSLO https://www.cpan.org/authors/id/C/CF/CFAERBER/Net-IDN-Encode-2.500.tar.gz; \
@@ -250,7 +224,7 @@ RUN curl -fLO 'https://www.cpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.94.tar.g
       ./Build test; \
       ./Build install ); \
     rm -rf Net-IDN-Encode-2.500 Net-IDN-Encode-2.500.tar.gz; \
-    rm -fr /root/.cpanm /root/Net-SSLeay-1.94* /root/IO-Socket-SSL-2.091* /usr/src/perl /usr/src/App-cpanminus-1.7047* /tmp/*; \
+    rm -fr /root/.cpanm /tmp/*; \
     cpanm --version && cpm --version; \
     # Wolfi ships a slim Perl core, so we pull the runtime CPAN modules our blacklist scripts import.
     # https://metacpan.org/pod/Domain::PublicSuffix
