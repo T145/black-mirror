@@ -8,6 +8,13 @@ FROM ${GO_IMAGE} AS golang
 
 WORKDIR /src
 
+# sum.golang.org cannot publish checksums for github.com/johnkerl/miller:
+# its repository contains test fixtures with filenames the checksum DB
+# rejects ("malformed file path"), so the deprecation lookup performed by
+# `go install` fails with a 404. Skip the checksum database for that module
+# path only; every other module stays verified against sum.golang.org.
+ENV GONOSUMDB=github.com/johnkerl/*
+
 RUN go install -v github.com/johnkerl/miller/v6/cmd/mlr@v6.15.0; \
     go install -v github.com/mikefarah/yq/v4@v4.46.1; \
     go install -v github.com/ipinfo/cli/ipinfo@ipinfo-3.3.1; \
