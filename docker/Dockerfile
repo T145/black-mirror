@@ -53,9 +53,13 @@ RUN set -e; \
     find /usr/local/bin/ -type f ! -name 'par*' -delete
 
 # Install wget with c-ares and libpsl support
+# OpenSSL 4 unconditionally removed the SSLv3 method API, so extend wget's
+# OPENSSL_NO_SSL3_METHOD guard to also exclude the code on OpenSSL 4+;
+# wolfi is a rolling release, so this keeps source builds working.
 RUN set -e; \
     curl -fsSLO https://ftp.gnu.org/gnu/wget/wget-1.25.0.tar.gz; \
     tar --strip-components=1 -xzf wget-1.25.0.tar.gz; \
+    sed -i 's/#ifndef OPENSSL_NO_SSL3_METHOD/#if !defined(OPENSSL_NO_SSL3_METHOD) \&\& OPENSSL_VERSION_NUMBER < 0x40000000L/' src/openssl.c; \
     ./configure --with-ssl=openssl --with-cares --with-libpsl; \
     make install; \
     rm -rf ./*
