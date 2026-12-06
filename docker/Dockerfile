@@ -110,10 +110,10 @@ USER root
 WORKDIR /root
 
 LABEL maintainer="T145" \
-      version="7.1.4" \
+      version="7.1.5" \
       description="Runs the \"Black Mirror\" project! Check it out GitHub!" \
       org.opencontainers.image.created="2025-11-01" \
-      org.opencontainers.image.revision="7.1.4" \
+      org.opencontainers.image.revision="7.1.5" \
       org.opencontainers.image.source="https://github.com/T145/black-mirror" \
       org.opencontainers.image.url="https://github.com/T145/black-mirror" \
       org.opencontainers.image.vendor="T145" \
@@ -173,9 +173,10 @@ ENV LC_ALL=en_US.UTF-8 \
     LD_LIBRARY_PATH=/usr/local/lib \
     PERL5OPTS=-Mutf8
 
-RUN python3 -m ensurepip --upgrade; \
+RUN set -e; \
+    python3 -m ensurepip --upgrade; \
     pip3 install --no-cache-dir --upgrade pip==24.3.1 setuptools==75.6.0 wheel==0.45.1; \
-    pip3 install --no-cache-dir csvkit==2.0.2; \
+    pip3 install --no-cache-dir csvkit==2.2.0; \
     find /usr/local/lib -type d -name '__pycache__' -exec rm -rf {} +
 
 RUN npm install -g @adguard/hostlist-compiler@1.0.39; \
