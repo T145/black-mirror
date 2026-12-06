@@ -195,6 +195,8 @@ RUN npm install -g @adguard/hostlist-compiler@1.0.39; \
     rm -rf /root/.npm
 
 # https://github.com/Perl/docker-perl
+# Current wolfi no longer ships getconf, so derive the bitness from perl's
+# Config instead (perl-utils, installed by the RUN below, guarantees a perl).
 WORKDIR /usr/src/perl
 RUN apk add --no-cache --virtual .perl-build build-base curl gnutar xz perl-utils openssl-dev zlib-dev libxcrypt-dev \
         gdbm-dev libnsl-dev util-linux-dev; \
@@ -203,7 +205,7 @@ RUN apk add --no-cache --virtual .perl-build build-base curl gnutar xz perl-util
     tar --strip-components=1 -xaf perl-5.43.4.tar.gz; \
     rm perl-5.43.4.tar.gz; \
     arch_name=$(gcc -dumpmachine); \
-    arch_bits=$(getconf LONG_BIT); \
+    arch_bits=$(perl -MConfig -e 'print int($Config{ptrsize} * 8)'); \
     arch_flag=$([ "${arch_bits}" = "64" ] && echo '-Duse64bitall' || echo '-Duse64bitint'); \
     ./Configure -Darchname="${arch_name}" "${arch_flag}" -Dusethreads -Duseshrplib -Dvendorprefix=/usr/local -Dusedevel -Dversiononly=undef -des; \
     make -j"$(nproc)"; \
