@@ -26,9 +26,11 @@ jobs:
       options: --user root
     steps:
       - name: Checkout repo
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Document manifest
         run: |
+          # The published image may predate csvkit; install it at runtime when missing.
+          command -v csvlook >/dev/null 2>&1 || pip3 install --no-cache-dir csvkit==2.2.0
           # shellcheck disable=SC2016
           jaq -r '["Source", "Method", "Description", "Homepage", "License"], (to_entries[] | .key as $key | .value.method as $method | .value.metadata | [$key, $method, .description, .homepage, .license]) | @csv' data/v2/manifest.json | csvlook >dist/SOURCES.md
       - name: Document AdGuard sources

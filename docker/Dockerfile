@@ -8,6 +8,13 @@ FROM ${GO_IMAGE} AS golang
 
 WORKDIR /src
 
+# sum.golang.org cannot publish checksums for github.com/johnkerl/miller:
+# its repository contains test fixtures with filenames the checksum DB
+# rejects ("malformed file path"), so the deprecation lookup performed by
+# `go install` fails with a 404. Skip the checksum database for that module
+# path only; every other module stays verified against sum.golang.org.
+ENV GONOSUMDB=github.com/johnkerl/*
+
 RUN go install -v github.com/johnkerl/miller/v6/cmd/mlr@v6.15.0; \
     go install -v github.com/mikefarah/yq/v4@v4.46.1; \
     go install -v github.com/ipinfo/cli/ipinfo@ipinfo-3.3.1; \
@@ -53,9 +60,13 @@ RUN set -e; \
     find /usr/local/bin/ -type f ! -name 'par*' -delete
 
 # Install wget with c-ares and libpsl support
+# OpenSSL 4 unconditionally removed the SSLv3 method API, so extend wget's
+# OPENSSL_NO_SSL3_METHOD guard to also exclude the code on OpenSSL 4+;
+# wolfi is a rolling release, so this keeps source builds working.
 RUN set -e; \
     curl -fsSLO https://ftp.gnu.org/gnu/wget/wget-1.25.0.tar.gz; \
     tar --strip-components=1 -xzf wget-1.25.0.tar.gz; \
+    sed -i 's/#ifndef OPENSSL_NO_SSL3_METHOD/#if !defined(OPENSSL_NO_SSL3_METHOD) \&\& OPENSSL_VERSION_NUMBER < 0x40000000L/' src/openssl.c; \
     ./configure --with-ssl=openssl --with-cares --with-libpsl; \
     make install; \
     rm -rf ./*
@@ -110,10 +121,10 @@ USER root
 WORKDIR /root
 
 LABEL maintainer="T145" \
-      version="7.1.4" \
+      version="7.1.5" \
       description="Runs the \"Black Mirror\" project! Check it out GitHub!" \
       org.opencontainers.image.created="2025-11-01" \
-      org.opencontainers.image.revision="7.1.4" \
+      org.opencontainers.image.revision="7.1.5" \
       org.opencontainers.image.source="https://github.com/T145/black-mirror" \
       org.opencontainers.image.url="https://github.com/T145/black-mirror" \
       org.opencontainers.image.vendor="T145" \
@@ -173,9 +184,10 @@ ENV LC_ALL=en_US.UTF-8 \
     LD_LIBRARY_PATH=/usr/local/lib \
     PERL5OPTS=-Mutf8
 
-RUN python3 -m ensurepip --upgrade; \
+RUN set -e; \
+    python3 -m ensurepip --upgrade; \
     pip3 install --no-cache-dir --upgrade pip==24.3.1 setuptools==75.6.0 wheel==0.45.1; \
-    pip3 install --no-cache-dir csvkit==2.0.2; \
+    pip3 install --no-cache-dir csvkit==2.2.0; \
     find /usr/local/lib -type d -name '__pycache__' -exec rm -rf {} +
 
 RUN npm install -g @adguard/hostlist-compiler@1.0.39; \
@@ -183,6 +195,8 @@ RUN npm install -g @adguard/hostlist-compiler@1.0.39; \
     rm -rf /root/.npm
 
 # https://github.com/Perl/docker-perl
+# Current wolfi no longer ships getconf, so derive the bitness from perl's
+# Config instead (perl-utils, installed by the RUN below, guarantees a perl).
 WORKDIR /usr/src/perl
 RUN apk add --no-cache --virtual .perl-build build-base curl gnutar xz perl-utils openssl-dev zlib-dev libxcrypt-dev \
         gdbm-dev libnsl-dev util-linux-dev; \
@@ -191,7 +205,7 @@ RUN apk add --no-cache --virtual .perl-build build-base curl gnutar xz perl-util
     tar --strip-components=1 -xaf perl-5.43.4.tar.gz; \
     rm perl-5.43.4.tar.gz; \
     arch_name=$(gcc -dumpmachine); \
-    arch_bits=$(getconf LONG_BIT); \
+    arch_bits=$(perl -MConfig -e 'print int($Config{ptrsize} * 8)'); \
     arch_flag=$([ "${arch_bits}" = "64" ] && echo '-Duse64bitall' || echo '-Duse64bitint'); \
     ./Configure -Darchname="${arch_name}" "${arch_flag}" -Dusethreads -Duseshrplib -Dvendorprefix=/usr/local -Dusedevel -Dversiononly=undef -des; \
     make -j"$(nproc)"; \
