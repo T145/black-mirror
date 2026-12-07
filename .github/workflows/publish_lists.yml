@@ -125,7 +125,7 @@ jobs:
       - name: Make the working tree safe
         run: git config --global --add safe.directory /__w/black-mirror/black-mirror
       - name: Update documents
-        uses: stefanzweifel/git-auto-commit-action@32e98448120552541e630c7992836985b7c00748
+        uses: stefanzweifel/git-auto-commit-action@0edf517155371dc037453397bfcdf0db4ca6d245
         with:
           # homage to the python linting utility "black"
           commit_message: "ci(build): ✨🍰✨"
