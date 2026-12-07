@@ -22,28 +22,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      #- name: Build a Docker image
-      #  run: docker build -t black-mirror .
       - name: Run Snyk to check Docker image for vulnerabilities
         # Snyk can be used to break the build when it detects vulnerabilities.
-        # In this case we want to upload the issues to GitHub Code Scanning
+        # In this case we want to upload the issues to GitHub Code Scanning.
+        # Note: snyk.sarif is only generated when --file references a real
+        # Dockerfile, so keep this pointing at the published image's Dockerfile.
         continue-on-error: true
-        uses: snyk/actions/docker@master
+        uses: snyk/actions/docker@v1
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
         with:
           image: ghcr.io/t145/black-mirror:latest
-          args: --file=docker/Dockerfile.chainguard
+          args: --file=docker/Dockerfile
       - name: "Filter SARIF for GitHub"
         shell: bash
         # Snyk produces multiple runs when --file is used.
         # GitHub now requires unique categories for each run in a single upload.
-        # We'll keep only the first run (the image scan) to satisfy GitHub's policy.
+        # We keep only the first run (the image scan) to satisfy GitHub's policy.
         run: |
           if [ -f snyk.sarif ]; then
-            jq '.runs = [.runs[0]]' snyk.sarif > snyk.sarif.tmp && mv snyk.sarif.tmp snyk.sarif
+            jq '.runs = ((.runs // [])[:1])' snyk.sarif > snyk.sarif.tmp && mv snyk.sarif.tmp snyk.sarif
           fi
       - name: Upload result to GitHub Code Scanning
+        # Skip cleanly when the scan failed and produced no SARIF file.
+        if: hashFiles('snyk.sarif') != ''
         uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: snyk.sarif
