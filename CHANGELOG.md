@@ -22,6 +22,9 @@
 
 **Closed issues:**
 
+- \[list\]: False positive – yellowcat.site [\#330](https://github.com/T145/black-mirror/issues/330)
+- False positive: wayza.com [\#329](https://github.com/T145/black-mirror/issues/329)
+- \[list\]: Remove false positive turisti.al [\#328](https://github.com/T145/black-mirror/issues/328)
 - \[docs\]: Outdated/Dead links. [\#263](https://github.com/T145/black-mirror/issues/263)
 - \[list\]:  Add lists from Hydra Dragon Antivirus [\#216](https://github.com/T145/black-mirror/issues/216)
 - Track down Windscribe's Social & Cryptominers lists [\#27](https://github.com/T145/black-mirror/issues/27)
@@ -29,6 +32,17 @@
 
 **Merged pull requests:**
 
+- fix\(actions\): Point Snyk container scan at the real Dockerfile [\#337](https://github.com/T145/black-mirror/pull/337) ([T145](https://github.com/T145))
+- chore: finalize develop into master \(Wolfi perl TLS stack + whitelist additions\) [\#332](https://github.com/T145/black-mirror/pull/332) ([T145](https://github.com/T145))
+- chore: finalize develop into master \(resolve PRs \#320-\#327\) [\#331](https://github.com/T145/black-mirror/pull/331) ([T145](https://github.com/T145))
+- \[list\]: Add OffSeq Mirage honeypot IPv4 list [\#327](https://github.com/T145/black-mirror/pull/327) ([thistehneisen](https://github.com/thistehneisen))
+- Replace the dead zonefiles.io feeds with their NetAPI equivalents [\#326](https://github.com/T145/black-mirror/pull/326) ([slavaolesik](https://github.com/slavaolesik))
+- chore\(deps\): bump the npm\_and\_yarn group across 1 directory with 9 updates [\#325](https://github.com/T145/black-mirror/pull/325) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump softprops/action-gh-release from 3.0.0 to 3.0.2 in /.github/workflows [\#324](https://github.com/T145/black-mirror/pull/324) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump docker/setup-qemu-action from 4.0.0 to 4.2.0 in /.github/workflows [\#323](https://github.com/T145/black-mirror/pull/323) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump actions/checkout from 6 to 7 in /.github/workflows [\#322](https://github.com/T145/black-mirror/pull/322) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump docker/login-action from 4.1.0 to 4.6.0 in /.github/workflows [\#321](https://github.com/T145/black-mirror/pull/321) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump docker/build-push-action from 7.1.0 to 7.3.0 in /.github/workflows [\#320](https://github.com/T145/black-mirror/pull/320) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump stefanzweifel/git-auto-commit-action from f53a62c26ed5971dd2ed8768e4142f08c767ea37 to 32e98448120552541e630c7992836985b7c00748 in /.github/workflows [\#317](https://github.com/T145/black-mirror/pull/317) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump Firenza/secrets-to-env from 1.3.0 to 1.4.0 in /.github/workflows [\#316](https://github.com/T145/black-mirror/pull/316) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump docker/build-push-action from 6.19.2 to 7.1.0 in /.github/workflows [\#315](https://github.com/T145/black-mirror/pull/315) ([dependabot[bot]](https://github.com/apps/dependabot))
