@@ -93,29 +93,29 @@
     <tr>
       <td>BLOCK_DOMAIN</td>
       <td>Punycode domains</td>
-      <td id="BLOCK-DOMAIN-line-count">8,015,825</td>
+      <td id="BLOCK-DOMAIN-line-count">8,016,611</td>
       <td id="BLOCK-DOMAIN-file-size">169M</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/BLOCK_DOMAIN.txt">🔗</a></td>
     </tr>
     <tr>
       <td>BLOCK_IPV4</td>
       <td>IPv4 addresses</td>
-      <td id="BLOCK-IPV4-line-count">582,061</td>
+      <td id="BLOCK-IPV4-line-count">585,826</td>
       <td id="BLOCK-IPV4-file-size">8.0M</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/BLOCK_IPV4.txt">🔗</a></td>
     </tr>
     <tr>
       <td>BLOCK_IPV6</td>
       <td>IPv6 addresses</td>
-      <td id="BLOCK-IPV6-line-count">1,629</td>
-      <td id="BLOCK-IPV6-file-size">46K</td>
+      <td id="BLOCK-IPV6-line-count">1,672</td>
+      <td id="BLOCK-IPV6-file-size">48K</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/BLOCK_IPV6.txt">🔗</a></td>
     </tr>
     <tr>
       <td>BLOCK_CIDR4</td>
       <td>IPv4 CIDR blocks</td>
-      <td id="BLOCK-CIDR4-line-count">13,369</td>
-      <td id="BLOCK-CIDR4-file-size">220K</td>
+      <td id="BLOCK-CIDR4-line-count">13,473</td>
+      <td id="BLOCK-CIDR4-file-size">222K</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/BLOCK_CIDR4.txt">🔗</a></td>
     </tr>
     <tr>
@@ -135,28 +135,28 @@
     <tr>
       <td>ALLOW_IPV4</td>
       <td>IPv4 addresses</td>
-      <td id="ALLOW-IPV4-line-count">20,338</td>
-      <td id="ALLOW-IPV4-file-size">277K</td>
+      <td id="ALLOW-IPV4-line-count">19,977</td>
+      <td id="ALLOW-IPV4-file-size">272K</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/ALLOW_IPV4.txt">🔗</a></td>
     </tr>
     <tr>
       <td>ALLOW_IPV6</td>
       <td>IPv6 addresses</td>
-      <td id="ALLOW-IPV6-line-count">3,542</td>
+      <td id="ALLOW-IPV6-line-count">3,544</td>
       <td id="ALLOW-IPV6-file-size">136K</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/ALLOW_IPV6.txt">🔗</a></td>
     </tr>
     <tr>
       <td>ALLOW_CIDR4</td>
       <td>IPv4 CIDR blocks</td>
-      <td id="ALLOW-CIDR4-line-count">9,379</td>
-      <td id="ALLOW-CIDR4-file-size">144K</td>
+      <td id="ALLOW-CIDR4-line-count">9,384</td>
+      <td id="ALLOW-CIDR4-file-size">145K</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/ALLOW_CIDR4.txt">🔗</a></td>
     </tr>
     <tr>
       <td>ALLOW_CIDR6</td>
       <td>IPv6 CIDR blocks</td>
-      <td id="ALLOW-CIDR6-line-count">161,538</td>
+      <td id="ALLOW-CIDR6-line-count">161,567</td>
       <td id="ALLOW-CIDR6-file-size">2.6M</td>
       <td align="center"><a href="https://github.com/T145/black-mirror/releases/download/latest/ALLOW_CIDR6.txt">🔗</a></td>
     </tr>
